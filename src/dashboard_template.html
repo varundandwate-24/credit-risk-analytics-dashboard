@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credit Risk Analytics Dashboard</title>
+<meta name="description" content="Interactive B2B credit risk dashboard: portfolio exposure, aging schedule, model-driven probability of default and expected credit loss.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<style>
+  :root{
+    --navy:#1F3864; --blue:#2E75B6; --sky:#41A5EE; --mist:#8FAADC;
+    --red:#B71C1C; --orange:#D84315; --amber:#EF6C00; --yellow:#F9A825; --green:#2E7D32;
+    --grey:#90A4AE; --ink:#1B2230; --muted:#5A6472; --line:#E3E7EE;
+    --bg:#F5F7FA; --card:#FFFFFF; --radius:10px;
+    --shadow:0 1px 2px rgba(16,24,40,.05), 0 4px 12px rgba(16,24,40,.06);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:14px; line-height:1.5; -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--blue)}
+  .wrap{max-width:1360px; margin:0 auto; padding:0 20px 56px}
+
+  /* ---------- header ---------- */
+  header{
+    background:linear-gradient(135deg,var(--navy) 0%,#2B4C86 100%); color:#fff;
+    padding:22px 0 18px; margin-bottom:18px;
+  }
+  .hd{max-width:1360px; margin:0 auto; padding:0 20px; display:flex; flex-wrap:wrap; gap:16px; align-items:flex-end; justify-content:space-between}
+  h1{margin:0; font-size:22px; letter-spacing:-.2px; font-weight:650}
+  .sub{opacity:.82; font-size:13px; margin-top:3px}
+  .prov{display:flex; flex-wrap:wrap; gap:8px}
+  .badge{
+    background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.22);
+    border-radius:999px; padding:4px 11px; font-size:12px; white-space:nowrap;
+  }
+  .badge b{font-weight:650}
+
+  /* ---------- filters ---------- */
+  .filters{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow); padding:12px 14px; margin-bottom:16px;
+    display:flex; flex-wrap:wrap; gap:14px; align-items:flex-end;
+  }
+  .fgroup{display:flex; flex-direction:column; gap:5px}
+  .flabel{font-size:11px; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); font-weight:600}
+  select,input[type=search]{
+    font:inherit; font-size:13px; padding:7px 10px; border:1px solid var(--line);
+    border-radius:7px; background:#fff; color:var(--ink); min-width:150px; outline:none;
+  }
+  select:focus,input[type=search]:focus{border-color:var(--blue); box-shadow:0 0 0 3px rgba(46,117,182,.14)}
+  .chips{display:flex; gap:6px; flex-wrap:wrap}
+  .chip{
+    border:1px solid var(--line); background:#fff; border-radius:999px; padding:6px 12px;
+    font-size:12.5px; cursor:pointer; user-select:none; transition:.12s; font-weight:500;
+  }
+  .chip:hover{border-color:var(--mist)}
+  .chip.on{background:var(--navy); border-color:var(--navy); color:#fff}
+  .chip .dot{display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:6px; vertical-align:baseline}
+  .toggle{display:flex; align-items:center; gap:7px; font-size:13px; cursor:pointer; padding-bottom:7px}
+  .btn{
+    font:inherit; font-size:13px; padding:7px 14px; border-radius:7px; cursor:pointer;
+    border:1px solid var(--line); background:#fff; color:var(--muted); font-weight:500;
+  }
+  .btn:hover{border-color:var(--muted); color:var(--ink)}
+  .spacer{flex:1 1 auto}
+
+  /* ---------- kpis ---------- */
+  .kpis{display:grid; grid-template-columns:repeat(6,1fr); gap:12px; margin-bottom:16px}
+  .kpi{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow); padding:14px 15px; position:relative; overflow:hidden;
+  }
+  .kpi::before{content:""; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--blue)}
+  .kpi.k-red::before{background:var(--red)} .kpi.k-amber::before{background:var(--yellow)}
+  .kpi.k-green::before{background:var(--green)} .kpi.k-navy::before{background:var(--navy)}
+  .kpi .lab{font-size:11px; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); font-weight:600}
+  .kpi .val{font-size:25px; font-weight:660; letter-spacing:-.5px; margin-top:5px; line-height:1.15}
+  .kpi .note{font-size:11.5px; color:var(--muted); margin-top:3px}
+
+  /* ---------- cards ---------- */
+  .grid{display:grid; gap:14px; margin-bottom:14px}
+  .g2{grid-template-columns:1fr 1fr}
+  .g23{grid-template-columns:2fr 1fr}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow); padding:15px 16px 12px;
+  }
+  .card h2{margin:0; font-size:14px; font-weight:650; letter-spacing:-.1px}
+  .card .cap{font-size:12px; color:var(--muted); margin:3px 0 10px}
+  .chartbox{position:relative; height:270px}
+  .chartbox.tall{height:320px}
+  .chartbox.short{height:230px}
+
+  /* ---------- table ---------- */
+  table{width:100%; border-collapse:collapse; font-size:12.5px}
+  th,td{padding:7px 9px; text-align:right; white-space:nowrap; border-bottom:1px solid var(--line)}
+  th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+  thead th{
+    background:var(--navy); color:#fff; font-weight:600; font-size:11.5px; cursor:pointer;
+    position:sticky; top:0; text-transform:uppercase; letter-spacing:.3px;
+  }
+  thead th:hover{background:#2B4C86}
+  tbody tr:hover{background:#F7F9FC}
+  .tblwrap{max-height:430px; overflow:auto; border:1px solid var(--line); border-radius:8px}
+  .gtag{display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; color:#fff}
+  .bar{position:relative; display:block; height:100%; }
+  .bcell{position:relative}
+  .bfill{position:absolute; left:0; top:3px; bottom:3px; background:rgba(46,117,182,.16); border-radius:3px}
+  .bnum{position:relative}
+  .empty{padding:36px; text-align:center; color:var(--muted)}
+
+  /* ---------- misc ---------- */
+  .note-box{
+    background:#FFF8E1; border:1px solid #F2D98C; border-radius:8px; padding:10px 13px;
+    font-size:12.5px; color:#6B4E00; margin-bottom:16px;
+  }
+  .legend{display:flex; flex-wrap:wrap; gap:12px; font-size:12px; color:var(--muted); margin-top:8px}
+  .legend span{display:flex; align-items:center; gap:5px}
+  .legend i{width:10px; height:10px; border-radius:2px; display:inline-block}
+  .mgrid{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:12px}
+  .mstat{background:#F7F9FC; border:1px solid var(--line); border-radius:8px; padding:10px}
+  .mstat .l{font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:.4px; font-weight:600}
+  .mstat .v{font-size:19px; font-weight:650; margin-top:2px}
+  footer{color:var(--muted); font-size:12.5px; text-align:center; padding:26px 20px 8px; line-height:1.7}
+  .cdnwarn{display:none; background:#FDECEA; border:1px solid #F5C2C0; color:#8B1A16; padding:10px 13px; border-radius:8px; margin-bottom:14px; font-size:13px}
+
+  @media (max-width:1100px){
+    .kpis{grid-template-columns:repeat(3,1fr)}
+    .g2,.g23{grid-template-columns:1fr}
+    .mgrid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:640px){
+    .kpis{grid-template-columns:repeat(2,1fr)}
+    .kpi .val{font-size:21px}
+    h1{font-size:19px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hd">
+    <div>
+      <h1>Credit Risk Analytics Dashboard</h1>
+      <div class="sub" id="subtitle">B2B trade-credit portfolio &middot; exposure, delinquency and model-driven expected credit loss</div>
+    </div>
+    <div class="prov" id="provenance"></div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="cdnwarn" id="cdnwarn">
+    Charts could not load because the charting library is served from a CDN and the network request failed.
+    All figures in the cards and tables below are still correct.
+  </div>
+
+  <div class="note-box">
+    <b>Synthetic data.</b> Every figure on this page is generated by <code>src/generate_data.py</code> and scored by the
+    model in <code>notebooks/credit_risk_pipeline.ipynb</code>. No real customer data is used anywhere in this project.
+  </div>
+
+  <!-- ---------------- filters ---------------- -->
+  <div class="filters">
+    <div class="fgroup">
+      <label class="flabel" for="fIndustry">Industry</label>
+      <select id="fIndustry"><option value="">All industries</option></select>
+    </div>
+    <div class="fgroup">
+      <label class="flabel" for="fCountry">Country</label>
+      <select id="fCountry"><option value="">All countries</option></select>
+    </div>
+    <div class="fgroup">
+      <label class="flabel" for="fSize">Size band</label>
+      <select id="fSize"><option value="">All sizes</option></select>
+    </div>
+    <div class="fgroup">
+      <span class="flabel">Risk grade</span>
+      <div class="chips" id="fGrades"></div>
+    </div>
+    <div class="fgroup">
+      <label class="flabel" for="fSearch">Search</label>
+      <input type="search" id="fSearch" placeholder="Company name&hellip;" autocomplete="off">
+    </div>
+    <label class="toggle"><input type="checkbox" id="fWatch"> Watchlist only</label>
+    <div class="spacer"></div>
+    <button class="btn" id="fReset">Reset filters</button>
+  </div>
+
+  <!-- ---------------- kpis ---------------- -->
+  <div class="kpis" id="kpis"></div>
+
+  <!-- ---------------- charts row 1 ---------------- -->
+  <div class="grid g23">
+    <div class="card">
+      <h2>Aging schedule</h2>
+      <div class="cap">Open receivable balance by days past due, at the reporting date.</div>
+      <div class="chartbox"><canvas id="cAging"></canvas></div>
+    </div>
+    <div class="card">
+      <h2>Exposure by risk grade</h2>
+      <div class="cap">Model grade A (safest) to E (severe).</div>
+      <div class="chartbox"><canvas id="cGrade"></canvas></div>
+    </div>
+  </div>
+
+  <!-- ---------------- charts row 2 ---------------- -->
+  <div class="grid g2">
+    <div class="card">
+      <h2>Industry exposure and overdue rate</h2>
+      <div class="cap">Bars: open exposure. Line: share of that exposure past due.</div>
+      <div class="chartbox"><canvas id="cIndustry"></canvas></div>
+    </div>
+    <div class="card">
+      <h2>Probability of default vs credit utilisation</h2>
+      <div class="cap">Each bubble is an obligor; size is exposure. Top-right quadrant is the danger zone.</div>
+      <div class="chartbox"><canvas id="cScatter"></canvas></div>
+    </div>
+  </div>
+
+  <!-- ---------------- trend ---------------- -->
+  <div class="grid">
+    <div class="card">
+      <h2>Delinquency trend, last 24 months</h2>
+      <div class="cap">Bars: value invoiced by due month. Line: share of that value paid late or defaulted.</div>
+      <div class="chartbox short"><canvas id="cTrend"></canvas></div>
+    </div>
+  </div>
+
+  <!-- ---------------- watchlist ---------------- -->
+  <div class="grid">
+    <div class="card">
+      <h2>Credit watchlist &mdash; highest expected credit loss</h2>
+      <div class="cap" id="tblCap">Sorted by expected credit loss. Click any column header to re-sort.</div>
+      <div class="tblwrap">
+        <table id="tbl">
+          <thead><tr id="tblHead"></tr></thead>
+          <tbody id="tblBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ---------------- model panel ---------------- -->
+  <div class="grid g2">
+    <div class="card">
+      <h2>Model performance</h2>
+      <div class="cap">Hold-out results for the champion model. Fixed &mdash; not affected by the filters above.</div>
+      <div class="mgrid" id="mstats"></div>
+      <div class="chartbox short"><canvas id="cDecile"></canvas></div>
+    </div>
+    <div class="card">
+      <h2>Calibration by risk grade</h2>
+      <div class="cap">Predicted probability against the default rate actually observed. Close to the diagonal means the probability can be trusted in a money calculation.</div>
+      <div class="chartbox short"><canvas id="cCalib"></canvas></div>
+      <div class="legend">
+        <span><i style="background:var(--navy)"></i> Predicted PD</span>
+        <span><i style="background:var(--red)"></i> Observed default rate</span>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    Built by <b>Varun Dandwate</b> &middot;
+    <a id="repoLink" href="#">Source code and full methodology on GitHub</a><br>
+    Python &middot; pandas &middot; scikit-learn &middot; PostgreSQL &middot; generated by <code>src/build_dashboard.py</code>
+  </footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script>
+/* =====================================================================
+   Credit Risk Analytics Dashboard - client logic
+   Data is embedded at build time by src/build_dashboard.py.
+   No network calls other than the Chart.js CDN above.
+   ===================================================================== */
+const DATA = __DASHBOARD_DATA__;
+
+/* ---------- palette ---------- */
+const NAVY='#1F3864', BLUE='#2E75B6', SKY='#41A5EE', MIST='#8FAADC', GREY='#90A4AE';
+const AGING_COLOURS=['#2E7D32','#F9A825','#EF6C00','#D84315','#B71C1C'];
+const GRADE_COLOURS={'A - Very Low':'#2E7D32','B - Low':'#7CB342','C - Moderate':'#F9A825',
+                     'D - High':'#EF6C00','E - Severe':'#B71C1C','Not scored':'#90A4AE'};
+
+/* ---------- formatting ---------- */
+const CUR = DATA.meta.currency_symbol || '€';
+function money(v){
+  const a=Math.abs(v);
+  if(a>=1e9) return CUR+(v/1e9).toFixed(2)+'bn';
+  if(a>=1e6) return CUR+(v/1e6).toFixed(1)+'M';
+  if(a>=1e3) return CUR+Math.round(v/1e3)+'k';
+  return CUR+Math.round(v);
+}
+function moneyFull(v){return CUR+Math.round(v).toLocaleString('en-GB');}
+function pct(v,dp){return (v*100).toFixed(dp===undefined?1:dp)+'%';}
+function num(v,dp){return Number(v).toFixed(dp===undefined?0:dp);}
+/* "C - Moderate" -> "C", "Not scored" -> "n/s" */
+function gradeShort(g){return g==='Not scored' ? 'n/s' : g.split(' ')[0];}
+
+/* ---------- state ---------- */
+const state={industry:'',country:'',size:'',grades:new Set(),search:'',watchOnly:false,
+             sortKey:'ecl',sortDir:-1};
+
+/* ---------- helpers ---------- */
+const CUSTOMERS = DATA.customers.map(c=>({
+  name:c.n, industry:DATA.dims.industry[c.i], country:DATA.dims.country[c.c],
+  size:DATA.dims.size[c.s], grade:DATA.dims.grade[c.g],
+  exposure:c.e, overdue:c.o, ecl:c.ecl, pd:c.pd, util:c.u, dpd:c.d,
+  limit:c.l, watch:c.w===1, aging:c.a, months:c.m||{}, scored:c.pd!==null
+}));
+
+function activeRows(){
+  const s=state.search.trim().toLowerCase();
+  return CUSTOMERS.filter(c=>
+       (!state.industry || c.industry===state.industry)
+    && (!state.country  || c.country===state.country)
+    && (!state.size     || c.size===state.size)
+    && (state.grades.size===0 || state.grades.has(c.grade))
+    && (!state.watchOnly || c.watch)
+    && (!s || c.name.toLowerCase().includes(s))
+  );
+}
+
+/* ---------- KPI block ---------- */
+function renderKpis(rows){
+  const exposure=rows.reduce((a,c)=>a+c.exposure,0);
+  const overdue =rows.reduce((a,c)=>a+c.overdue,0);
+  const ecl     =rows.reduce((a,c)=>a+c.ecl,0);
+  const watch   =rows.filter(c=>c.watch).length;
+  const wdpd    = exposure>0 ? rows.reduce((a,c)=>a+c.dpd*c.exposure,0)/exposure : 0;
+  const ovPct   = exposure>0 ? overdue/exposure : 0;
+  const ovClass = ovPct<=0.10?'k-green':(ovPct<=0.20?'k-amber':'k-red');
+
+  const cards=[
+    {l:'Total exposure', v:money(exposure), n:rows.length.toLocaleString()+' obligors', c:'k-navy'},
+    {l:'Overdue amount', v:money(overdue),  n:'past the due date', c:'k-red'},
+    {l:'Overdue %',      v:pct(ovPct),      n:'policy tolerance 10%', c:ovClass},
+    {l:'Weighted avg DPD',v:num(wdpd)+' d', n:'exposure-weighted', c:wdpd<=15?'k-green':'k-amber'},
+    {l:'Expected credit loss',v:money(ecl), n:'PD × LGD × EAD', c:'k-red'},
+    {l:'Watchlist accounts', v:watch.toLocaleString(), n:'util &gt; 80% and DPD &gt; 30', c:'k-amber'}
+  ];
+  document.getElementById('kpis').innerHTML = cards.map(k=>
+    `<div class="kpi ${k.c}"><div class="lab">${k.l}</div><div class="val">${k.v}</div><div class="note">${k.n}</div></div>`
+  ).join('');
+}
+
+/* ---------- charts ---------- */
+const charts={};
+const HAS_CHART = typeof Chart !== 'undefined';
+if(!HAS_CHART){document.getElementById('cdnwarn').style.display='block';}
+
+const BASE_OPTS={
+  responsive:true, maintainAspectRatio:false,
+  plugins:{legend:{display:false}},
+  animation:{duration:250}
+};
+
+function draw(id,cfg){
+  if(!HAS_CHART) return;
+  if(charts[id]){charts[id].destroy();}
+  const el=document.getElementById(id);
+  if(!el) return;
+  charts[id]=new Chart(el.getContext('2d'),cfg);
+}
+
+function renderAging(rows){
+  const totals=[0,0,0,0,0];
+  rows.forEach(c=>{for(let i=0;i<5;i++) totals[i]+=c.aging[i];});
+  const sum=totals.reduce((a,b)=>a+b,0)||1;
+  draw('cAging',{
+    type:'bar',
+    data:{labels:DATA.dims.aging,
+          datasets:[{data:totals,backgroundColor:AGING_COLOURS,borderRadius:4,maxBarThickness:74}]},
+    options:{...BASE_OPTS,
+      scales:{y:{ticks:{callback:v=>money(v)},grid:{color:'#EEF1F6'}},x:{grid:{display:false}}},
+      plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>
+        moneyFull(ctx.parsed.y)+'  ('+pct(ctx.parsed.y/sum)+' of book)'}}}}
+  });
+}
+
+function renderGrade(rows){
+  const labels=DATA.dims.grade.filter(g=>g!=='Not scored').concat(['Not scored']);
+  const vals=labels.map(g=>rows.filter(c=>c.grade===g).reduce((a,c)=>a+c.exposure,0));
+  const keep=labels.map((l,i)=>[l,vals[i]]).filter(p=>p[1]>0);
+  const total=keep.reduce((a,p)=>a+p[1],0)||1;
+  draw('cGrade',{
+    type:'doughnut',
+    data:{labels:keep.map(p=>p[0]),
+          datasets:[{data:keep.map(p=>p[1]),
+                     backgroundColor:keep.map(p=>GRADE_COLOURS[p[0]]),borderWidth:2,borderColor:'#fff'}]},
+    options:{...BASE_OPTS, cutout:'58%',
+      plugins:{legend:{display:true,position:'bottom',labels:{boxWidth:10,font:{size:11},padding:9}},
+               tooltip:{callbacks:{label:ctx=>ctx.label+': '+moneyFull(ctx.parsed)+' ('+pct(ctx.parsed/total)+')'}}}}
+  });
+}
+
+function renderIndustry(rows){
+  const map={};
+  rows.forEach(c=>{
+    const m=map[c.industry]||(map[c.industry]={e:0,o:0});
+    m.e+=c.exposure; m.o+=c.overdue;
+  });
+  const items=Object.entries(map).sort((a,b)=>b[1].e-a[1].e).slice(0,12);
+  draw('cIndustry',{
+    type:'bar',
+    data:{labels:items.map(i=>i[0]),
+      datasets:[
+        {type:'bar',label:'Exposure',data:items.map(i=>i[1].e),backgroundColor:BLUE,borderRadius:3,order:2,yAxisID:'y'},
+        {type:'line',label:'Overdue %',data:items.map(i=>i[1].e>0?100*i[1].o/i[1].e:0),
+         borderColor:'#B71C1C',backgroundColor:'#B71C1C',borderWidth:2,pointRadius:3,tension:.25,order:1,yAxisID:'y1'}
+      ]},
+    options:{...BASE_OPTS,
+      plugins:{legend:{display:true,position:'top',labels:{boxWidth:10,font:{size:11}}},
+        tooltip:{callbacks:{label:ctx=>ctx.datasetIndex===0
+          ? 'Exposure: '+moneyFull(ctx.parsed.y)
+          : 'Overdue: '+ctx.parsed.y.toFixed(1)+'%'}}},
+      scales:{
+        y:{position:'left',ticks:{callback:v=>money(v)},grid:{color:'#EEF1F6'}},
+        y1:{position:'right',ticks:{callback:v=>v.toFixed(0)+'%'},grid:{display:false},min:0},
+        x:{ticks:{maxRotation:52,minRotation:35,font:{size:10}},grid:{display:false}}}}
+  });
+}
+
+function renderScatter(rows){
+  const scored=rows.filter(c=>c.scored && c.exposure>0);
+  const maxE=Math.max(1,...scored.map(c=>c.exposure));
+  const byGrade={};
+  scored.forEach(c=>{(byGrade[c.grade]||(byGrade[c.grade]=[])).push({
+    x:Math.min(c.util,2.5), ux:c.util, y:c.pd,
+    r:4+14*Math.sqrt(c.exposure/maxE), name:c.name, e:c.exposure});});
+  draw('cScatter',{
+    type:'bubble',
+    data:{datasets:Object.entries(byGrade).map(([g,pts])=>({
+      label:g,data:pts,backgroundColor:(GRADE_COLOURS[g]||GREY)+'B0',
+      borderColor:GRADE_COLOURS[g]||GREY,borderWidth:1}))},
+    options:{...BASE_OPTS,
+      plugins:{legend:{display:true,position:'top',labels:{boxWidth:9,font:{size:10.5}}},
+        tooltip:{callbacks:{label:ctx=>{const d=ctx.raw;
+          return d.name+' — PD '+pct(d.y)+', utilisation '+pct(d.ux)+', exposure '+moneyFull(d.e);}}}},
+      scales:{
+        x:{title:{display:true,text:'Credit utilisation',font:{size:11}},
+           ticks:{callback:v=>(v*100).toFixed(0)+'%'},grid:{color:'#EEF1F6'},min:0},
+        y:{title:{display:true,text:'Probability of default (12m)',font:{size:11}},
+           ticks:{callback:v=>(v*100).toFixed(0)+'%'},grid:{color:'#EEF1F6'},min:0}}}
+  });
+}
+
+function renderTrend(rows){
+  const n=DATA.dims.months.length;
+  const due=new Array(n).fill(0), late=new Array(n).fill(0);
+  rows.forEach(c=>{
+    for(const k in c.months){
+      const i=+k, v=c.months[k];
+      due[i]+=v[0]; late[i]+=v[1];
+    }
+  });
+  draw('cTrend',{
+    type:'bar',
+    data:{labels:DATA.dims.months,
+      datasets:[
+        {type:'bar',label:'Invoiced (due in month)',data:due,backgroundColor:MIST,borderRadius:2,order:2,yAxisID:'y'},
+        {type:'line',label:'Paid late or defaulted %',data:due.map((d,i)=>d>0?100*late[i]/d:null),
+         borderColor:'#B71C1C',backgroundColor:'#B71C1C',borderWidth:2,pointRadius:2,tension:.3,
+         spanGaps:true,order:1,yAxisID:'y1'}
+      ]},
+    options:{...BASE_OPTS,
+      plugins:{legend:{display:true,position:'top',labels:{boxWidth:10,font:{size:11}}},
+        tooltip:{callbacks:{label:ctx=>ctx.datasetIndex===0
+          ? 'Invoiced: '+moneyFull(ctx.parsed.y)
+          : 'Late: '+(ctx.parsed.y===null?'n/a':ctx.parsed.y.toFixed(1)+'%')}}},
+      scales:{
+        y:{ticks:{callback:v=>money(v)},grid:{color:'#EEF1F6'}},
+        y1:{position:'right',ticks:{callback:v=>v.toFixed(0)+'%'},grid:{display:false},min:0},
+        x:{ticks:{font:{size:10},maxRotation:0,autoSkip:true,maxTicksLimit:12},grid:{display:false}}}}
+  });
+}
+
+/* ---------- table ---------- */
+const COLS=[
+  {k:'name',     t:'Company',   f:v=>v},
+  {k:'industry', t:'Industry',  f:v=>v},
+  {k:'grade',    t:'Grade',     f:v=>`<span class="gtag" style="background:${GRADE_COLOURS[v]||GREY}" title="${v}">${gradeShort(v)}</span>`},
+  {k:'pd',       t:'PD 12m',    f:v=>v===null?'&mdash;':pct(v)},
+  {k:'util',     t:'Utilisation',f:v=>pct(v)},
+  {k:'dpd',      t:'Avg DPD',   f:v=>num(v)},
+  {k:'exposure', t:'Exposure',  f:v=>moneyFull(v), bar:true},
+  {k:'overdue',  t:'Overdue',   f:v=>moneyFull(v)},
+  {k:'ecl',      t:'ECL',       f:v=>v>0?moneyFull(v):'&mdash;'}
+];
+
+function renderTable(rows){
+  document.getElementById('tblHead').innerHTML =
+    COLS.map(c=>`<th data-k="${c.k}">${c.t}${state.sortKey===c.k?(state.sortDir<0?' ▼':' ▲'):''}</th>`).join('');
+
+  const sorted=[...rows].sort((a,b)=>{
+    const x=a[state.sortKey], y=b[state.sortKey];
+    if(x===null) return 1; if(y===null) return -1;
+    if(typeof x==='string') return state.sortDir*x.localeCompare(y);
+    return state.sortDir*(x-y);
+  }).slice(0,50);
+
+  const maxE=Math.max(1,...sorted.map(r=>r.exposure));
+  const body=document.getElementById('tblBody');
+  if(!sorted.length){
+    body.innerHTML='<tr><td colspan="9" class="empty">No obligors match these filters.</td></tr>';
+  }else{
+    body.innerHTML=sorted.map(r=>'<tr>'+COLS.map(c=>{
+      const val=c.f(r[c.k]);
+      if(c.bar){
+        const w=(100*r.exposure/maxE).toFixed(1);
+        return `<td class="bcell"><span class="bfill" style="width:${w}%"></span><span class="bnum">${val}</span></td>`;
+      }
+      return `<td>${val}</td>`;
+    }).join('')+'</tr>').join('');
+  }
+  document.getElementById('tblCap').innerHTML =
+    `Showing the top ${Math.min(50,sorted.length)} of ${rows.length.toLocaleString()} obligors in the current selection. Click any column header to re-sort.`;
+
+  document.querySelectorAll('#tblHead th').forEach(th=>{
+    th.onclick=()=>{
+      const k=th.dataset.k;
+      if(state.sortKey===k){state.sortDir*=-1;}else{state.sortKey=k;state.sortDir=(k==='name'||k==='industry'||k==='grade')?1:-1;}
+      renderTable(activeRows());
+    };
+  });
+}
+
+/* ---------- static model panels ---------- */
+function renderModelPanels(){
+  const m=DATA.model;
+  document.getElementById('mstats').innerHTML=[
+    {l:'ROC-AUC',v:m.roc_auc.toFixed(3)},
+    {l:'Gini',v:m.gini.toFixed(3)},
+    {l:'KS statistic',v:m.ks.toFixed(3)},
+    {l:'Recall',v:pct(m.recall,0)}
+  ].map(s=>`<div class="mstat"><div class="l">${s.l}</div><div class="v">${s.v}</div></div>`).join('');
+
+  draw('cDecile',{
+    type:'bar',
+    data:{labels:DATA.deciles.map(d=>'D'+d.decile),
+      datasets:[
+        {type:'bar',label:'Actual default rate',data:DATA.deciles.map(d=>100*d.actual),
+         backgroundColor:DATA.deciles.map((d,i)=>i<2?'#B71C1C':(i<4?'#EF6C00':MIST)),borderRadius:3,order:2},
+        {type:'line',label:'Predicted PD',data:DATA.deciles.map(d=>100*d.pred),
+         borderColor:NAVY,backgroundColor:NAVY,borderWidth:2,pointRadius:3,tension:.25,order:1}
+      ]},
+    options:{...BASE_OPTS,
+      plugins:{legend:{display:true,position:'top',labels:{boxWidth:10,font:{size:11}}},
+        tooltip:{callbacks:{label:ctx=>ctx.dataset.label+': '+ctx.parsed.y.toFixed(1)+'%'}}},
+      scales:{y:{ticks:{callback:v=>v+'%'},grid:{color:'#EEF1F6'},
+                 title:{display:true,text:'12-month default rate',font:{size:11}}},
+              x:{grid:{display:false},title:{display:true,text:'Risk decile (D0 = riskiest)',font:{size:11}}}}}
+  });
+
+  draw('cCalib',{
+    type:'bar',
+    data:{labels:DATA.calibration.map(c=>gradeShort(c.grade)),
+      datasets:[
+        {label:'Predicted PD',data:DATA.calibration.map(c=>100*c.pred),backgroundColor:NAVY,borderRadius:3},
+        {label:'Observed',data:DATA.calibration.map(c=>100*c.actual),backgroundColor:'#B71C1C',borderRadius:3}
+      ]},
+    options:{...BASE_OPTS,
+      plugins:{legend:{display:false},
+        tooltip:{callbacks:{title:ctx=>'Grade '+ctx[0].label,
+          label:ctx=>ctx.dataset.label+': '+ctx.parsed.y.toFixed(1)+'%'}}},
+      scales:{y:{ticks:{callback:v=>v+'%'},grid:{color:'#EEF1F6'}},x:{grid:{display:false}}}}
+  });
+}
+
+/* ---------- orchestration ---------- */
+function renderAll(){
+  const rows=activeRows();
+  renderKpis(rows);
+  renderAging(rows);
+  renderGrade(rows);
+  renderIndustry(rows);
+  renderScatter(rows);
+  renderTrend(rows);
+  renderTable(rows);
+}
+
+function initFilters(){
+  const fill=(id,values)=>{
+    const el=document.getElementById(id);
+    values.slice().sort().forEach(v=>{
+      const o=document.createElement('option'); o.value=v; o.textContent=v; el.appendChild(o);
+    });
+  };
+  fill('fIndustry',DATA.dims.industry);
+  fill('fCountry',DATA.dims.country);
+  fill('fSize',DATA.dims.size);
+
+  const gc=document.getElementById('fGrades');
+  DATA.dims.grade.forEach(g=>{
+    const b=document.createElement('button');
+    b.className='chip'; b.dataset.g=g;
+    b.innerHTML=`<span class="dot" style="background:${GRADE_COLOURS[g]||GREY}"></span>${gradeShort(g)}`;
+    b.title=g;
+    b.onclick=()=>{
+      if(state.grades.has(g)){state.grades.delete(g); b.classList.remove('on');}
+      else{state.grades.add(g); b.classList.add('on');}
+      renderAll();
+    };
+    gc.appendChild(b);
+  });
+
+  document.getElementById('fIndustry').onchange=e=>{state.industry=e.target.value; renderAll();};
+  document.getElementById('fCountry').onchange =e=>{state.country =e.target.value; renderAll();};
+  document.getElementById('fSize').onchange    =e=>{state.size    =e.target.value; renderAll();};
+  document.getElementById('fWatch').onchange   =e=>{state.watchOnly=e.target.checked; renderAll();};
+
+  let t=null;
+  document.getElementById('fSearch').oninput=e=>{
+    clearTimeout(t); const v=e.target.value;
+    t=setTimeout(()=>{state.search=v; renderAll();},180);
+  };
+
+  document.getElementById('fReset').onclick=()=>{
+    state.industry=state.country=state.size=state.search='';
+    state.watchOnly=false; state.grades.clear();
+    document.getElementById('fIndustry').value='';
+    document.getElementById('fCountry').value='';
+    document.getElementById('fSize').value='';
+    document.getElementById('fSearch').value='';
+    document.getElementById('fWatch').checked=false;
+    document.querySelectorAll('#fGrades .chip').forEach(c=>c.classList.remove('on'));
+    renderAll();
+  };
+}
+
+function initHeader(){
+  const m=DATA.model, meta=DATA.meta;
+  document.getElementById('provenance').innerHTML=[
+    `Portfolio as at <b>${meta.as_of_date}</b>`,
+    `Model <b>${m.version}</b>`,
+    `Hold-out AUC <b>${m.roc_auc.toFixed(3)}</b>`,
+    `<b>${meta.n_customers.toLocaleString()}</b> obligors &middot; <b>${meta.n_invoices.toLocaleString()}</b> invoices`
+  ].map(s=>`<span class="badge">${s}</span>`).join('');
+  const link=document.getElementById('repoLink');
+  link.href=meta.repo_url; link.textContent=meta.repo_url.replace(/^https:\/\//,'');
+}
+
+initHeader();
+initFilters();
+renderModelPanels();
+renderAll();
+</script>
+</body>
+</html>
