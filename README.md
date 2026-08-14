@@ -2,7 +2,7 @@
 
 # 📊 Credit Risk Analytics Dashboard
 
-**An end-to-end B2B trade-credit risk platform — synthetic data generation, a point-in-time feature mart, a calibrated probability-of-default model, a governed SQL analytics layer, and an executive Power BI dashboard.**
+**An end-to-end B2B trade-credit risk platform — synthetic data generation, a point-in-time feature mart, a calibrated probability-of-default model, a governed SQL analytics layer, and an interactive executive dashboard.**
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![pandas](https://img.shields.io/badge/pandas-2.x-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
