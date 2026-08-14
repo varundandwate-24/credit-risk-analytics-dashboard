@@ -2,13 +2,12 @@
 
 # 📊 Credit Risk Analytics Dashboard
 
-**An end-to-end B2B trade-credit risk platform — synthetic data generation, a point-in-time feature mart, a calibrated probability-of-default model, a governed SQL analytics layer, and an executive Power BI dashboard.**
+**An end-to-end B2B trade-credit risk platform — synthetic data generation, a point-in-time feature mart, a calibrated probability-of-default model, a governed SQL analytics layer, and an interactive executive dashboard.**
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![pandas](https://img.shields.io/badge/pandas-2.x-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.7-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![SQL](https://img.shields.io/badge/PostgreSQL-14%2B-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Power BI](https://img.shields.io/badge/Power%20BI-DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)](https://jupyter.org/)
 [![Tests](https://img.shields.io/badge/tests-pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)](tests/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
@@ -16,6 +15,8 @@
 </div>
 
 ---
+
+Open the Live Dashboard - https://varundandwate-24.github.io/credit-risk-analytics-dashboard/
 
 ## 📌 The business problem
 
