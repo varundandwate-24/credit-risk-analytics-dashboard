@@ -1,0 +1,1001 @@
+customer_id,company_name,industry,country,size_band,annual_revenue,credit_limit,credit_score_external,payment_terms_days,account_created_date
+CUST-00001,Barth Stiftung & Co. KGaA,Healthcare & Pharma,France,Micro,538000,5000,759.0,45,2022-12-02
+CUST-00002,Nek & Jansdr,Manufacturing,United Kingdom,Small,3312000,70000,644.0,14,2023-06-13
+CUST-00003,  Stey Stiftung & Co. KGaA ,Energy & Utilities,Netherlands,Micro,1424000,45000,779.0,90,2023-05-11
+CUST-00004,Schäfer GmbH & Co. KG,Information Technology,France,Micro,574000,5000,720.0,30,2024-09-16
+CUST-00005,  Green and Sons ,Retail & E-commerce,Sweden,Small,3953000,70000,687.0,30,2024-04-14
+CUST-00006,Bauer,Public Sector & Education,Netherlands,Small,2954000,25000,720.0,60,2023-11-16
+CUST-00007,Trubin KGaA,Healthcare & Pharma,United Kingdom,Mid-Market,9994000,225000,803.0,60,2024-01-23
+CUST-00008,Lindner,Healthcare & Pharma,Netherlands,Small,3124000,25000,,45,2024-02-19
+CUST-00009,Wright-Barker,Retail & E-commerce,France,Mid-Market,19147000,425000,696.0,90,2022-12-21
+CUST-00010,Harrison LLC,Manufacturing,Spain,Small,5387000,125000,699.0,60,2023-09-21
+CUST-00011,Moenen & Verwoert,Manufacturing,Netherlands,Small,3894000,40000,708.0,60,2024-05-17
+CUST-00012,Palmer LLC,Financial Services,Germany,Small,2628000,40000,711.0,30,2023-06-09
+CUST-00013,Stichting van Laar,Professional Services,Poland,Small,1316000,10000,690.0,30,2022-08-20
+CUST-00014,  Kostolzin AG ,Healthcare & Pharma,Netherlands,Enterprise,101949000,1600000,778.0,45,2023-10-18
+CUST-00015,Schottin Schönland GmbH,Manufacturing,Spain,Small,4731000,25000,617.0,60,2023-01-17
+CUST-00016,Tlustek AG,Hospitality & Leisure,France,Micro,376000,5000,648.0,30,2022-12-22
+CUST-00017,Wilson Harris and Francis,Wholesale & Distribution,Netherlands,Small,2582000,60000,669.0,45,2025-03-10
+CUST-00018,Palmer Group,Construction,Spain,Mid-Market,7730000,45000,645.0,60,2022-05-14
+CUST-00019,Fröhlich Koch II GmbH,,France,Micro,477000,10000,660.0,45,2025-04-25
+CUST-00020,Phillips Cross and Miah,Professional Services,Netherlands,Small,1345000,10000,767.0,30,2022-09-09
+CUST-00021,Geißler,Information Technology,Sweden,Mid-Market,10389000,175000,699.0,30,2023-12-14
+CUST-00022,Henschel,Manufacturing,Belgium,Mid-Market,25991000,500000,792.0,60,2022-03-28
+CUST-00023,Lamb-Scott,Public Sector & Education,Spain,Enterprise,59884000,1800000,769.0,60,2024-05-21
+CUST-00024,Roht,Financial Services,Netherlands,Small,2657000,20000,602.0,30,2024-02-05
+CUST-00025,Duncan Read and George,Healthcare & Pharma,Netherlands,Small,1586000,15000,698.0,45,2022-09-01
+CUST-00026,  Alexander-Collins ,Retail & E-commerce,Spain,Small,2390000,45000,680.0,30,2024-01-01
+CUST-00027,Jopich,Wholesale & Distribution,United Kingdom,Enterprise,151182000,2500000,836.0,45,2022-11-23
+CUST-00028,Morley Young and Graham,Construction,Germany,Small,2921000,60000,700.0,60,2022-03-19
+CUST-00029,Davidson-Morris,Retail & E-commerce,Spain,Mid-Market,9738000,60000,689.0,30,2022-02-12
+CUST-00030,Weinhold Sauer GmbH & Co. KG,Information Technology,Belgium,Small,2483000,35000,790.0,30,2023-01-28
+CUST-00031,Klotz Hartmann AG & Co. KG,Information Technology,Germany,Small,1856000,55000,811.0,30,2025-07-21
+CUST-00032,Conradi Wende AG,Public Sector & Education,Spain,Mid-Market,12960000,225000,671.0,60,2024-06-03
+CUST-00033,Johnson Ltd,Transportation & Logistics,France,Small,1831000,35000,709.0,45,2026-03-30
+CUST-00034,de Jode Vastraedsd NV,Manufacturing,Belgium,Mid-Market,12315000,175000,750.0,60,2024-01-02
+CUST-00035,Rädel Hermann KG,Wholesale & Distribution,Spain,Small,2275000,30000,765.0,60,2022-01-15
+CUST-00036,Atkinson Richardson and Wilkinson,Retail & E-commerce,France,Small,2150000,45000,654.0,30,2022-10-02
+CUST-00037,Stichting Soos,Retail & E-commerce,Sweden,Small,1595000,25000,612.0,30,2022-10-04
+CUST-00038,van Hoevel en van Zwindrecht & Adriaensdr,Wholesale & Distribution,Italy,Small,1954000,20000,735.0,14,2024-12-23
+CUST-00039,Hesse,Hospitality & Leisure,Germany,Small,2486000,40000,579.0,60,2023-07-10
+CUST-00040,Patberg AG,Professional Services,Belgium,Micro,1199000,20000,,30,2023-12-09
+CUST-00041,Schwital Patberg KG,Manufacturing,Sweden,Micro,347000,5000,703.0,90,2025-02-15
+CUST-00042,Patel and Sons,Energy & Utilities,Poland,Small,1734000,25000,698.0,60,2022-05-11
+CUST-00043,Ackermann,Information Technology,Netherlands,Small,1346000,25000,693.0,14,2025-06-08
+CUST-00044,Niemeier Bähr AG,Transportation & Logistics,Germany,Small,1549000,20000,678.0,45,2025-04-02
+CUST-00045,Stichting Cornelisse,Energy & Utilities,Germany,Micro,1059000,10000,567.0,60,2023-09-20
+CUST-00046,May Cunningham and Jones,Healthcare & Pharma,Poland,Small,2841000,60000,726.0,45,2024-04-09
+CUST-00047,Miller Clarke and Jones,Manufacturing,Sweden,Micro,645000,5000,736.0,60,2025-03-01
+CUST-00048,Hettner GmbH & Co. OHG,Transportation & Logistics,Italy,Mid-Market,10147000,200000,628.0,45,2024-11-23
+CUST-00049,Hahn Reuter e.G.,Information Technology,Germany,Mid-Market,7159000,100000,741.0,30,2023-01-12
+CUST-00050,Gute,Retail & E-commerce,Poland,Micro,396000,5000,760.0,30,2022-03-26
+CUST-00051,Kuhl Steckel KGaA,Retail & E-commerce,Netherlands,Small,1780000,30000,629.0,30,2023-10-21
+CUST-00052,Qbuzz,Construction,Belgium,Micro,184000,5000,722.0,30,2023-04-19
+CUST-00053,Dussen van Hentschel GbR,,Germany,Micro,328000,5000,762.0,45,2023-08-18
+CUST-00054,Brown-Naylor,Professional Services,France,Micro,214000,5000,607.0,30,2023-10-31
+CUST-00055,Albers AG,Information Technology,France,Micro,686000,15000,653.0,30,2022-08-08
+CUST-00056,Bonbach,Healthcare & Pharma,Netherlands,Small,2474000,70000,792.0,45,2025-11-19
+CUST-00057,Howe LLC,Manufacturing,Netherlands,Mid-Market,15793000,250000,605.0,60,2024-03-27
+CUST-00058,Smith King and Stevens,Professional Services,Italy,Micro,155000,5000,634.0,30,2025-07-08
+CUST-00059,  Hudson Bradshaw and Jones ,Retail & E-commerce,Netherlands,Small,991000,10000,619.0,30,2023-10-13
+CUST-00060,AgruniekRijnvallei,Retail & E-commerce,Belgium,Mid-Market,11976000,125000,583.0,30,2023-09-29
+CUST-00061,Slater LLC,Professional Services,Netherlands,Enterprise,10310000,80000,741.0,30,2023-12-30
+CUST-00062,Aalberts Industries,Wholesale & Distribution,Germany,Small,3514000,75000,707.0,60,2022-05-20
+CUST-00063,Steinberg KGaA,Professional Services,Germany,Micro,156000,5000,779.0,30,2022-11-26
+CUST-00064,Bolander GmbH,Healthcare & Pharma,United Kingdom,Small,3142000,45000,758.0,45,2026-03-04
+CUST-00065,Dörr Hering AG & Co. OHG,Professional Services,Belgium,Small,1006000,10000,712.0,30,2023-08-18
+CUST-00066,Patterson Oliver and White,Wholesale & Distribution,Germany,Enterprise,126939000,1800000,771.0,45,2022-09-05
+CUST-00067,Williams PLC,Wholesale & Distribution,Italy,Small,7768000,125000,772.0,45,2023-05-05
+CUST-00068,Riley PLC,Transportation & Logistics,Netherlands,Mid-Market,2875000,60000,751.0,14,2022-04-30
+CUST-00069,Bennett and Sons,Construction,Spain,Micro,514000,10000,734.0,60,2023-08-09
+CUST-00070,Jones-Dobson,Manufacturing,Germany,Small,1175000,15000,814.0,90,2022-09-21
+CUST-00071,Konings NV,Retail & E-commerce,Sweden,Mid-Market,10768000,150000,804.0,30,2023-08-11
+CUST-00072,Pritchard-Leonard,Manufacturing,Netherlands,Small,2230000,45000,664.0,60,2023-11-03
+CUST-00073,Koninklijke van Schevinghuizen,Energy & Utilities,France,Small,3023000,35000,850.0,60,2023-11-12
+CUST-00074,Doyle Inc,Hospitality & Leisure,United Kingdom,Enterprise,25188000,400000,684.0,30,2024-09-15
+CUST-00075,Riehl,Construction,France,Mid-Market,10732000,200000,736.0,30,2025-02-19
+CUST-00076,Sinclair Parker and Jones,Transportation & Logistics,Italy,Small,905000,10000,593.0,45,2023-07-31
+CUST-00077,Bohlander GmbH & Co. OHG,Transportation & Logistics,Netherlands,Small,2653000,65000,716.0,60,2024-10-27
+CUST-00078,Rees Inc,Professional Services,Germany,Small,1219000,15000,595.0,30,2022-11-30
+CUST-00079,Kusch AG,Wholesale & Distribution,Poland,Small,1228000,40000,782.0,14,2022-06-16
+CUST-00080,Sager KG,Healthcare & Pharma,Poland,Small,4244000,100000,711.0,45,2025-04-27
+CUST-00081,  Reeves Moss and Armstrong ,Professional Services,Belgium,Micro,343000,5000,,30,2025-12-27
+CUST-00082,Stichting Timmermans,Manufacturing,France,Mid-Market,28305000,375000,787.0,14,2025-07-03
+CUST-00083,Byrne-Davies,Healthcare & Pharma,Spain,Mid-Market,19245000,225000,685.0,14,2023-12-10
+CUST-00084,Nyrstar holding,Retail & E-commerce,Spain,Mid-Market,6205000,100000,801.0,30,2022-09-21
+CUST-00085,Hale PLC,Construction,Poland,Enterprise,48194000,700000,646.0,60,2022-11-11
+CUST-00086,Powell PLC,Retail & E-commerce,Italy,Mid-Market,9384000,100000,723.0,30,2025-07-18
+CUST-00087,West-Francië van & Doorhof,Information Technology,Germany,Mid-Market,19426000,225000,727.0,30,2023-08-20
+CUST-00088,Kirby-Williams,Wholesale & Distribution,United Kingdom,Mid-Market,12984000,125000,603.0,45,2024-06-08
+CUST-00089,Jacobi Jäckel,Retail & E-commerce,Belgium,Small,1925000,45000,780.0,30,2024-01-13
+CUST-00090,  Rädel ,,Netherlands,Small,1987000,45000,741.0,45,2024-05-07
+CUST-00091,Warren Burns and Adams,Retail & E-commerce,Italy,Micro,432000,10000,722.0,30,2023-11-23
+CUST-00092,Clark-Dean,Information Technology,France,Small,3326000,35000,732.0,30,2023-08-07
+CUST-00093,Heydrich GmbH,Manufacturing,Netherlands,Micro,598000,5000,598.0,60,2024-03-13
+CUST-00094,Trupp GmbH,Manufacturing,United Kingdom,Micro,500000,15000,704.0,90,2024-04-15
+CUST-00095,Thomson Pritchard and Jones,Transportation & Logistics,Germany,Small,1288000,30000,777.0,60,2022-04-23
+CUST-00096,Thomson LLC,Professional Services,Netherlands,Small,1150000,25000,736.0,90,2022-06-24
+CUST-00097,Shepherd and Sons,Manufacturing,France,Micro,318000,5000,708.0,60,2022-10-19
+CUST-00098,Fritsch Weihmann GmbH & Co. KG,Construction,Spain,Mid-Market,5389000,35000,675.0,60,2023-11-24
+CUST-00099,Loos,,France,Mid-Market,17440000,200000,510.0,90,2023-10-29
+CUST-00100,Dowerg AG,Public Sector & Education,Netherlands,Micro,464000,10000,681.0,60,2024-08-07
+CUST-00101,Ritter AG,Financial Services,France,Micro,881000,15000,640.0,30,2024-10-16
+CUST-00102,van Dijk & Hoogers,Information Technology,Netherlands,Small,732000,15000,713.0,30,2025-11-26
+CUST-00103,Hargreaves-Begum,Hospitality & Leisure,Sweden,Mid-Market,8033000,150000,809.0,30,2025-01-13
+CUST-00104,Kelly-Smith,Public Sector & Education,Germany,Mid-Market,9503000,125000,735.0,60,2022-05-19
+CUST-00105,Porter-Young,Healthcare & Pharma,Poland,Micro,445000,10000,801.0,45,2024-08-16
+CUST-00106,  Oversteeg & Kok ,Information Technology,Netherlands,Mid-Market,10604000,225000,790.0,45,2022-09-24
+CUST-00107,Jennings-Pratt,Manufacturing,Netherlands,Micro,478000,5000,549.0,60,2024-02-04
+CUST-00108,Raet,TRANSPORTATION & LOGISTICS,Belgium,Small,690000,10000,660.0,45,2022-10-06
+CUST-00109,Hering,Retail & E-commerce,Spain,Enterprise,98665000,2400000,701.0,30,2024-07-15
+CUST-00110,Hak & de Haas,Financial Services,Sweden,Micro,716000,10000,723.0,30,2023-04-08
+CUST-00111,Morton-Warren,Manufacturing,France,Micro,519000,5000,702.0,60,2025-07-22
+CUST-00112,Koninklijke Oda,Retail & E-commerce,Germany,Small,1219000,20000,655.0,30,2023-03-12
+CUST-00113,Knowles Group,Transportation & Logistics,Netherlands,Small,897000,20000,732.0,45,2023-01-18
+CUST-00114,Stichting Schokman,Professional Services,France,Enterprise,53758000,1000000,697.0,30,2022-05-16
+CUST-00115,Metro,Retail & E-commerce,Germany,Enterprise,144298000,2500000,688.0,90,2025-02-20
+CUST-00116,Baum Drub GbR,Energy & Utilities,Poland,Micro,776000,5000,726.0,60,2023-03-13
+CUST-00117,Hunt Phillips and Griffiths,Information Technology,Belgium,Micro,261000,10000,806.0,30,2024-02-20
+CUST-00118,Royal Timmermans,Information Technology,Spain,Mid-Market,10817000,325000,793.0,30,2024-12-18
+CUST-00119,de Jode Vastraedsd Groep,Manufacturing,Italy,Micro,583000,10000,675.0,30,2023-06-06
+CUST-00120,Thomas-Williams,Professional Services,Netherlands,Mid-Market,10487000,200000,693.0,30,2024-10-06
+CUST-00121,Striebitz,Professional Services,Belgium,Small,1829000,25000,781.0,30,2023-10-17
+CUST-00122,Walter,Professional Services,Poland,Micro,92000,5000,677.0,30,2026-03-14
+CUST-00123,Knappe GmbH & Co. KG,Construction,Belgium,Mid-Market,9654000,100000,,60,2022-12-26
+CUST-00124,  Wall Johnson and Adams ,Manufacturing,France,Micro,380000,5000,761.0,60,2024-03-20
+CUST-00125,Lyons O'Sullivan and King,Construction,Poland,Small,864000,20000,680.0,60,2024-05-25
+CUST-00126,Ceva Logistics,Wholesale & Distribution,Netherlands,Small,1997000,20000,665.0,45,2023-09-01
+CUST-00127,Lonen & van Boven,Transportation & Logistics,Poland,Small,1903000,30000,665.0,45,2022-11-10
+CUST-00128,Stey Weiß AG & Co. KGaA,Retail & E-commerce,Germany,Mid-Market,4247000,55000,712.0,30,2025-10-15
+CUST-00129,Stoffelsz NV,Retail & E-commerce,France,Small,2378000,30000,658.0,30,2023-05-29
+CUST-00130,Thornton-Jenkins,Professional Services,Germany,Enterprise,72326000,900000,665.0,90,2024-12-10
+CUST-00131,Chubb,Retail & E-commerce,France,Enterprise,60967000,675000,654.0,30,2023-11-24
+CUST-00132,van de Ven & van Northeim,Financial Services,Netherlands,Small,1839000,40000,739.0,30,2024-01-02
+CUST-00133,Sorgatz AG,Professional Services,Netherlands,Micro,228000,5000,,30,2025-10-28
+CUST-00134,Stichting Ouwerkerk,Manufacturing,Germany,Mid-Market,19035000,350000,798.0,60,2024-06-29
+CUST-00135,Hecker Gumprich AG & Co. KG,Professional Services,Germany,Enterprise,20701000,575000,728.0,30,2025-02-03
+CUST-00136,Smith Group,Construction,France,Small,2334000,35000,642.0,60,2023-04-27
+CUST-00137,Meyer GmbH & Co. KG,Public Sector & Education,Netherlands,Small,1931000,35000,698.0,60,2024-12-23
+CUST-00138,Gude,Wholesale & Distribution,Netherlands,Small,2072000,20000,697.0,60,2022-09-13
+CUST-00139,Kraus,Healthcare & Pharma,Netherlands,Micro,256000,5000,706.0,60,2023-10-24
+CUST-00140,ASR,CONSTRUCTION,Belgium,Small,1438000,30000,655.0,14,2024-05-05
+CUST-00141,Holmes Lawrence and Taylor,Wholesale & Distribution,Germany,Small,2752000,45000,,45,2022-07-05
+CUST-00142,Lloyd-Roberts,Wholesale & Distribution,Netherlands,Mid-Market,5844000,75000,658.0,60,2025-09-03
+CUST-00143,  Mitschke ,Financial Services,France,Mid-Market,16126000,475000,833.0,60,2023-07-08
+CUST-00144,Smith Baker and Murphy,Professional Services,Spain,Mid-Market,7399000,125000,850.0,45,2025-04-12
+CUST-00145,Koninklijke van de Eerenbeemt,Wholesale & Distribution,United Kingdom,Small,1664000,25000,618.0,90,2024-01-02
+CUST-00146,Hendrix Genetics,Hospitality & Leisure,Germany,Small,1768000,20000,659.0,45,2023-02-24
+CUST-00147,Taylor Power and Mitchell,Transportation & Logistics,Italy,Mid-Market,2969000,95000,817.0,14,2024-03-17
+CUST-00148,Wilms Wulff GmbH & Co. OHG,Wholesale & Distribution,France,Mid-Market,12464000,150000,743.0,45,2023-04-20
+CUST-00149,Scheffers & van Este,Manufacturing,France,Small,4629000,40000,716.0,60,2025-10-16
+CUST-00150,Hussain Dixon and Newton,Construction,Netherlands,Mid-Market,14439000,300000,707.0,60,2023-10-28
+CUST-00151,Etzler AG & Co. KG,Healthcare & Pharma,Germany,Micro,659000,5000,728.0,45,2022-11-24
+CUST-00152,Faulkner-Cole,Financial Services,Belgium,Mid-Market,11249000,225000,638.0,30,2024-05-18
+CUST-00153,Miles-Freeman,Retail & E-commerce,Netherlands,Micro,332000,5000,694.0,30,2023-07-15
+CUST-00154,Meeusen NV,Wholesale & Distribution,United Kingdom,Micro,463000,5000,752.0,45,2024-02-11
+CUST-00155,de Gruil NV,Retail & E-commerce,Germany,Small,2230000,20000,647.0,30,2022-08-08
+CUST-00156,Burns-Black,Information Technology,Netherlands,Micro,338000,10000,723.0,14,2025-11-18
+CUST-00157,van Spreeuwel & Mosley,Transportation & Logistics,Netherlands,Micro,560000,5000,607.0,45,2023-03-02
+CUST-00158,Eaton Industries,Professional Services,Netherlands,Micro,924000,20000,652.0,30,2022-06-25
+CUST-00159,Holt-Davies,Information Technology,Belgium,Small,1925000,20000,749.0,30,2024-05-12
+CUST-00160,van Maasgouw & Hoogers,Healthcare & Pharma,Netherlands,Mid-Market,6066000,125000,631.0,45,2023-12-21
+CUST-00161,Ferran Groep,Retail & E-commerce,France,Micro,242000,5000,758.0,30,2024-04-26
+CUST-00162,van Leeuwen & Lansink,Financial Services,Germany,Small,3549000,70000,710.0,30,2022-11-30
+CUST-00163,Lamb-Kelly,Hospitality & Leisure,France,Mid-Market,6055000,80000,689.0,30,2022-11-08
+CUST-00164,  Koninklijke Schilt ,Construction,Sweden,Micro,558000,5000,674.0,60,2023-06-09
+CUST-00165,Stichting van Munster,Wholesale & Distribution,Poland,Micro,418000,10000,667.0,45,2023-01-29
+CUST-00166,Powell Watkins and Stone,Manufacturing,France,Mid-Market,17433000,425000,688.0,60,2025-05-25
+CUST-00167,Zahn KGaA,,Germany,Mid-Market,10344000,175000,764.0,45,2025-04-26
+CUST-00168,Wells and Sons,Healthcare & Pharma,United Kingdom,Small,1673000,50000,790.0,45,2022-11-05
+CUST-00169,Wyatt Clarke and Davies,Transportation & Logistics,Sweden,Mid-Market,6677000,75000,756.0,45,2023-05-28
+CUST-00170,Mohaupt Stiftung & Co. KG,Public Sector & Education,Belgium,Micro,297000,5000,737.0,45,2026-05-19
+CUST-00171,Stichting Heijmen,Transportation & Logistics,Netherlands,Small,3578000,30000,749.0,30,2023-09-22
+CUST-00172,Griffiths-Payne,WHOLESALE & DISTRIBUTION,Spain,Mid-Market,10211000,100000,610.0,90,2024-12-31
+CUST-00173,AC Restaurants,Hospitality & Leisure,Netherlands,Micro,414000,5000,639.0,30,2025-09-11
+CUST-00174,Bruder KG,Financial Services,Spain,Mid-Market,10119000,175000,799.0,30,2024-09-24
+CUST-00175,Henk,Retail & E-commerce,Netherlands,Small,1178000,5000,606.0,30,2022-06-01
+CUST-00176,Clements Baker and Foster,Construction,Netherlands,Mid-Market,6799000,150000,733.0,60,2025-08-13
+CUST-00177,Gill Ward and Rowe,Manufacturing,Spain,Small,3762000,50000,569.0,60,2024-07-12
+CUST-00178,van de Klashorst Groep,Public Sector & Education,United Kingdom,Small,1675000,40000,789.0,60,2024-08-26
+CUST-00179,van Boulogne NV,Financial Services,France,Micro,434000,5000,673.0,30,2023-08-08
+CUST-00180,Hunt-Woods,Information Technology,Italy,Micro,522000,15000,,30,2026-01-23
+CUST-00181,van Duyvenvoorde & Köster,Financial Services,Italy,Mid-Market,16129000,200000,747.0,30,2024-07-27
+CUST-00182,Siering,Financial Services,Belgium,Micro,1344000,35000,754.0,14,2023-02-23
+CUST-00183,Warner Bros/Eyeworks,Wholesale & Distribution,Ireland,Micro,623000,10000,653.0,14,2024-10-03
+CUST-00184,Koninklijke Pieters van der Maes,Transportation & Logistics,Germany,Micro,532000,5000,693.0,45,2022-12-28
+CUST-00185,Wallace-Smith,Healthcare & Pharma,Netherlands,Micro,764000,5000,565.0,45,2023-12-09
+CUST-00186,Bureau Veritas,Professional Services,Italy,Mid-Market,4231000,100000,723.0,30,2024-06-08
+CUST-00187,Barton-Clayton,Manufacturing,Germany,Small,1648000,45000,737.0,60,2025-04-13
+CUST-00188,  Roberts-Cook ,Retail & E-commerce,Poland,Enterprise,32732000,375000,563.0,60,2022-12-12
+CUST-00189,Hofmann,Information Technology,Netherlands,Micro,267000,5000,718.0,30,2023-06-18
+CUST-00190,Plath AG & Co. OHG,Hospitality & Leisure,Netherlands,Small,1726000,45000,712.0,30,2023-03-31
+CUST-00191,Atkinson Group,Financial Services,Netherlands,Small,2921000,35000,770.0,30,2024-12-27
+CUST-00192,Stumpf GmbH & Co. KGaA,Hospitality & Leisure,France,Small,1296000,35000,778.0,30,2025-10-10
+CUST-00193,Noack,Retail & E-commerce,Italy,Mid-Market,2767000,20000,563.0,30,2024-11-15
+CUST-00194,Geldens NV,Energy & Utilities,Germany,Enterprise,294419000,2500000,782.0,60,2024-06-07
+CUST-00195,Marshall-Rogers,Retail & E-commerce,Netherlands,Mid-Market,5942000,50000,676.0,30,2024-05-21
+CUST-00196,  Mühle Röhrdanz GmbH & Co. OHG ,Retail & E-commerce,Germany,Micro,1114000,25000,647.0,30,2023-05-10
+CUST-00197,  Pearle ,Professional Services,Germany,Micro,184000,5000,669.0,30,2024-08-12
+CUST-00198,Kitzmann Tintzmann GmbH & Co. KG,Financial Services,United Kingdom,Small,1880000,30000,819.0,30,2022-03-13
+CUST-00199,Koninklijke Oosterhek,Retail & E-commerce,United Kingdom,Micro,164000,5000,772.0,30,2022-05-10
+CUST-00200,  Lucas Baldwin and Wilkinson ,Transportation & Logistics,Netherlands,Mid-Market,9413000,125000,,45,2024-07-27
+CUST-00201,Gröttner AG & Co. OHG,Healthcare & Pharma,Belgium,Small,1444000,30000,720.0,45,2025-01-19
+CUST-00202,Hofmann Ullrich KG,Public Sector & Education,United Kingdom,Small,1343000,35000,741.0,60,2026-03-20
+CUST-00203,Holzapfel,Wholesale & Distribution,Germany,Mid-Market,5750000,80000,751.0,90,2023-07-30
+CUST-00204,Doyle LLC,Retail & E-commerce,Germany,Mid-Market,12608000,150000,632.0,30,2024-08-24
+CUST-00205,Brown-Wilkinson,Construction,France,Micro,518000,10000,689.0,60,2023-01-16
+CUST-00206,Claesdr Groep,Hospitality & Leisure,Germany,Micro,700000,10000,728.0,30,2023-07-28
+CUST-00207,van Tours & Greij,Retail & E-commerce,Netherlands,Small,1364000,25000,741.0,30,2025-01-16
+CUST-00208,Kirby Jones and Cook,Information Technology,Netherlands,Small,2154000,15000,610.0,30,2024-12-09
+CUST-00209,Singh-Jones,RETAIL & E-COMMERCE,Spain,Micro,248000,5000,,30,2024-02-16
+CUST-00210,Hughes-Mellor,Wholesale & Distribution,Germany,Small,1883000,25000,694.0,45,2025-06-12
+CUST-00211,Flantz AG & Co. KG,Information Technology,Italy,Mid-Market,7739000,150000,637.0,30,2026-04-02
+CUST-00212,Caspar Hering AG,Professional Services,Belgium,Mid-Market,8761000,70000,569.0,30,2022-10-07
+CUST-00213,auch Schlauchin Schenk e.V.,Retail & E-commerce,Belgium,Small,2695000,40000,829.0,30,2022-07-12
+CUST-00214,Wulf GmbH & Co. OHG,Healthcare & Pharma,Spain,Small,3334000,75000,724.0,90,2025-04-09
+CUST-00215,Spar Holding,Information Technology,Germany,Micro,333000,10000,742.0,45,2023-05-18
+CUST-00216,Royal van Dam,Information Technology,Netherlands,Small,2942000,55000,765.0,30,2022-09-14
+CUST-00217,Gnodde BV,Retail & E-commerce,Netherlands,Small,1763000,15000,763.0,30,2024-11-19
+CUST-00218,Hettner OHG mbH,Retail & E-commerce,United Kingdom,Small,1576000,35000,747.0,30,2024-11-08
+CUST-00219,Smith PLC,Financial Services,Belgium,Small,1959000,30000,754.0,30,2023-04-11
+CUST-00220,Harper Group,Manufacturing,Italy,Micro,464000,10000,690.0,60,2026-08-03
+CUST-00221,Möchlichen,Transportation & Logistics,Belgium,Micro,872000,10000,712.0,45,2022-10-14
+CUST-00222,Oostveen NV,Wholesale & Distribution,Germany,Micro,610000,5000,653.0,60,2023-08-04
+CUST-00223,Tintzmann Metz AG,Professional Services,Germany,Mid-Market,7690000,95000,687.0,60,2024-05-13
+CUST-00224,  Hettner e.V. ,,Netherlands,Small,1858000,40000,710.0,60,2025-09-25
+CUST-00225,Speer,Transportation & Logistics,Italy,Micro,1197000,0,713.0,45,2024-10-11
+CUST-00226,Clark-Wilson,Financial Services,Netherlands,Mid-Market,23180000,200000,632.0,30,2024-05-12
+CUST-00227,  Mason-Hammond ,Construction,Poland,Small,1143000,15000,686.0,90,2022-03-18
+CUST-00228,Wright-West,Wholesale & Distribution,Netherlands,Small,1930000,50000,,45,2024-03-11
+CUST-00229,Havenbedrijf Rotterdam,Professional Services,France,Enterprise,42246000,475000,830.0,30,2023-08-09
+CUST-00230,Royal den Haag,Retail & E-commerce,Netherlands,Micro,472000,10000,815.0,30,2025-12-28
+CUST-00231,Woningstichting Eigen Haard,RETAIL & E-COMMERCE,Spain,Micro,323000,5000,680.0,30,2023-11-16
+CUST-00232,Thomas Williams and Stanley,Manufacturing,Netherlands,Small,2887000,35000,660.0,60,2024-04-23
+CUST-00233,Geerling BV,Public Sector & Education,France,Micro,978000,30000,741.0,90,2022-11-27
+CUST-00234,Schaaf,Professional Services,Sweden,Small,849000,15000,604.0,30,2025-06-02
+CUST-00235,Perry Allen and Miller,Financial Services,United Kingdom,Micro,386000,5000,644.0,30,2023-09-12
+CUST-00236,Reynolds-Williams,Healthcare & Pharma,Netherlands,Micro,445000,5000,658.0,60,2023-03-16
+CUST-00237,van Eck & van Veen,Wholesale & Distribution,Italy,Micro,436000,5000,693.0,45,2025-02-03
+CUST-00238,Godfrey-Ross,Healthcare & Pharma,Belgium,Small,4988000,65000,804.0,45,2023-04-28
+CUST-00239,Fritsch GmbH,Construction,Netherlands,Micro,590000,10000,671.0,30,2024-03-25
+CUST-00240,Athlon Car Lease,Retail & E-commerce,Belgium,Micro,677000,10000,608.0,30,2024-02-23
+CUST-00241,Wesack Rogner AG,Healthcare & Pharma,Italy,Mid-Market,9862000,325000,850.0,60,2024-10-22
+CUST-00242,Tins NV,Healthcare & Pharma,Belgium,Small,2000000,25000,734.0,45,2024-09-29
+CUST-00243,die Bont Groep,Hospitality & Leisure,Spain,Small,703000,10000,700.0,30,2022-03-30
+CUST-00244,Taylor Hall and Holloway,Wholesale & Distribution,United Kingdom,Micro,755000,5000,686.0,45,2023-09-10
+CUST-00245,Scholtz Wernecke GmbH & Co. KGaA,PROFESSIONAL SERVICES,Belgium,Small,1747000,35000,734.0,30,2022-05-15
+CUST-00246,Wesack Birnbaum AG & Co. OHG,Energy & Utilities,Germany,Micro,1263000,10000,708.0,60,2023-04-27
+CUST-00247,Simons & van Engelen,Professional Services,Spain,Small,1319000,35000,706.0,30,2023-01-12
+CUST-00248,Eberhardt Baum KGaA,Manufacturing,Germany,Micro,560000,15000,686.0,60,2023-03-10
+CUST-00249,Tröst AG & Co. KGaA,Manufacturing,Netherlands,Mid-Market,12950000,125000,681.0,60,2022-07-27
+CUST-00250,le Luc BV,Manufacturing,Germany,Mid-Market,17921000,300000,642.0,14,2022-07-26
+CUST-00251,Hall Inc,Professional Services,Poland,Micro,183000,5000,703.0,30,2023-10-31
+CUST-00252,Ortmann Stiftung & Co. KG,Energy & Utilities,Germany,Micro,986000,25000,718.0,60,2022-10-25
+CUST-00253,Koninklijke van Rijthoven,Manufacturing,Netherlands,Micro,592000,10000,750.0,60,2024-10-04
+CUST-00254,van Kempen & van der Zijl,Hospitality & Leisure,Netherlands,Small,822000,5000,621.0,30,2025-08-02
+CUST-00255,Bates-Foster,HOSPITALITY & LEISURE,Netherlands,Micro,121000,5000,676.0,30,2022-10-12
+CUST-00256,Bohnbach GbR,Information Technology,Ireland,Mid-Market,9192000,90000,794.0,30,2024-08-06
+CUST-00257,  Royal Ruijs ,Healthcare & Pharma,France,Mid-Market,21308000,375000,690.0,45,2022-04-28
+CUST-00258,Wood-Smart,Retail & E-commerce,Spain,Mid-Market,18880000,125000,573.0,30,2025-10-02
+CUST-00259,Niemeier,Construction,Spain,Small,1758000,25000,606.0,60,2025-08-01
+CUST-00260,  Powell-Ward ,Professional Services,Germany,Enterprise,139833000,2500000,757.0,90,2024-04-27
+CUST-00261,  Kostolzin ,Retail & E-commerce,Italy,Micro,434000,5000,704.0,30,2025-05-16
+CUST-00262,Stichting Pastoors,Healthcare & Pharma,Ireland,Small,3284000,50000,718.0,45,2023-10-02
+CUST-00263,Heintze Wulf GmbH & Co. KG,Transportation & Logistics,Spain,Small,1348000,25000,684.0,45,2024-09-15
+CUST-00264,Morris-Cole,Retail & E-commerce,United Kingdom,Enterprise,44766000,525000,804.0,45,2025-07-24
+CUST-00265,Denkavit International,Financial Services,Belgium,Small,1984000,45000,834.0,30,2026-05-25
+CUST-00266,Oderwald AG,Retail & E-commerce,Italy,Mid-Market,3516000,75000,722.0,30,2024-11-10
+CUST-00267,Arnold Ross and Spencer,TRANSPORTATION & LOGISTICS,Netherlands,Micro,711000,10000,739.0,45,2026-07-12
+CUST-00268,van den Wittenboer NV,Retail & E-commerce,Spain,Enterprise,41745000,900000,692.0,30,2024-10-08
+CUST-00269,Connor Carr and Morgan,Retail & E-commerce,Germany,Small,1302000,25000,754.0,30,2023-05-30
+CUST-00270,Porter-Pritchard,Construction,France,Small,951000,20000,786.0,60,2023-04-08
+CUST-00271,Kruschwitz,CONSTRUCTION,Poland,Enterprise,45131000,400000,696.0,14,2023-01-04
+CUST-00272,Jüttner OHG mbH,Retail & E-commerce,France,Small,3632000,25000,740.0,30,2023-12-29
+CUST-00273,Junck Schomber Stiftung & Co. KG,Construction,Netherlands,Small,3524000,25000,676.0,60,2022-09-20
+CUST-00274,Doorhof BV,Professional Services,Spain,Small,739000,10000,594.0,30,2025-08-26
+CUST-00275,Hövel,Information Technology,Sweden,Micro,415000,10000,700.0,30,2024-01-07
+CUST-00276,Green Stewart and Carter,Manufacturing,United Kingdom,Small,1601000,35000,680.0,60,2023-02-26
+CUST-00277,Martin AG & Co. KGaA,Transportation & Logistics,Poland,Micro,621000,5000,700.0,45,2024-07-14
+CUST-00278,Baum Bien GmbH,Wholesale & Distribution,Italy,Micro,604000,10000,759.0,14,2023-05-07
+CUST-00279,Evans-Crawford,Financial Services,Poland,Mid-Market,9675000,175000,651.0,30,2023-03-03
+CUST-00280,Ali Richardson and Gardner,Energy & Utilities,Germany,Small,2955000,65000,756.0,60,2024-07-25
+CUST-00281,John Group,Construction,Belgium,Small,1260000,10000,753.0,60,2026-02-13
+CUST-00282,  Hendriks ,Retail & E-commerce,Italy,Small,3422000,80000,691.0,90,2022-12-01
+CUST-00283,Opmans & van Leeuwen,Hospitality & Leisure,Sweden,Small,1563000,15000,715.0,30,2022-09-20
+CUST-00284,Mies Hermighausen OHG mbH,Hospitality & Leisure,Netherlands,Small,1642000,20000,758.0,90,2024-03-16
+CUST-00285,Hutchinson-Davies,Professional Services,Netherlands,Mid-Market,2141000,60000,744.0,30,2022-12-04
+CUST-00286,Williams LLC,Manufacturing,Germany,Enterprise,77313000,900000,610.0,60,2024-12-26
+CUST-00287,Schwital Löffler Stiftung & Co. KG,Construction,Spain,Small,3509000,60000,788.0,60,2022-11-23
+CUST-00288,Martinair,Manufacturing,Poland,Small,4117000,85000,780.0,60,2023-11-29
+CUST-00289,de Jager & van Roijen,Wholesale & Distribution,France,Small,1028000,20000,643.0,45,2023-07-14
+CUST-00290,Thies Hübel AG,Retail & E-commerce,Netherlands,Small,1583000,10000,647.0,30,2025-03-18
+CUST-00291,Höfig Anders KG,Energy & Utilities,Germany,Small,1775000,40000,736.0,60,2024-08-18
+CUST-00292,Binner,Construction,Italy,Small,3023000,50000,825.0,60,2025-11-01
+CUST-00293,Oestrovsky,Financial Services,Germany,Small,2868000,30000,819.0,14,2023-11-18
+CUST-00294,Wigman & Momberg,Retail & E-commerce,Netherlands,Small,1320000,20000,706.0,30,2022-02-10
+CUST-00295,Scholl GbR,Energy & Utilities,Germany,Small,2910000,40000,645.0,60,2025-11-03
+CUST-00296,Wilms,Financial Services,Italy,Small,917000,10000,809.0,30,2026-02-24
+CUST-00297,Etzler,Public Sector & Education,Belgium,Micro,312000,5000,725.0,60,2022-04-30
+CUST-00298,Schottin KGaA,Healthcare & Pharma,Netherlands,Micro,562000,10000,666.0,45,2023-02-08
+CUST-00299,Pearson-Rhodes,Healthcare & Pharma,Germany,Mid-Market,16252000,400000,850.0,45,2024-04-28
+CUST-00300,Galenzone & Speijer,Professional Services,Sweden,Small,660000,10000,639.0,90,2025-10-02
+CUST-00301,KEMA,Healthcare & Pharma,Belgium,Micro,466000,15000,789.0,45,2024-10-14
+CUST-00302,Fitzgerald LLC,Retail & E-commerce,Belgium,Small,2687000,35000,675.0,14,2024-07-20
+CUST-00303,Heydrich,Wholesale & Distribution,Netherlands,Mid-Market,5549000,85000,714.0,45,2023-09-15
+CUST-00304,Johnston-Curtis,Wholesale & Distribution,Germany,Micro,589000,5000,603.0,45,2022-11-07
+CUST-00305,Stichting van Metz,Energy & Utilities,Italy,Mid-Market,14646000,275000,716.0,60,2024-07-24
+CUST-00306,Mitchell and Sons,Wholesale & Distribution,Spain,Mid-Market,23064000,250000,814.0,45,2022-08-15
+CUST-00307,Steuer,Manufacturing,Belgium,Small,2209000,30000,730.0,60,2023-11-21
+CUST-00308,Stichting de Roo,Professional Services,Poland,Small,1340000,10000,688.0,14,2024-11-05
+CUST-00309,Wilkinson-Murphy,Hospitality & Leisure,Germany,Micro,455000,5000,645.0,30,2025-01-15
+CUST-00310,Steinberg,Retail & E-commerce,Poland,Enterprise,28646000,800000,719.0,30,2025-10-21
+CUST-00311,SIF group,Wholesale & Distribution,Netherlands,Small,1971000,25000,622.0,45,2023-01-07
+CUST-00312,Dörr Steuer GbR,Manufacturing,Germany,Mid-Market,9772000,125000,652.0,60,2025-06-30
+CUST-00313,Verda Groep,Hospitality & Leisure,Italy,Small,1188000,25000,738.0,30,2024-04-17
+CUST-00314,Collins West and Walker,Manufacturing,Poland,Micro,875000,20000,778.0,30,2023-01-02
+CUST-00315,Enexis,Manufacturing,Spain,Micro,766000,10000,711.0,60,2026-01-13
+CUST-00316,Harding LLC,Transportation & Logistics,United Kingdom,Mid-Market,5710000,70000,642.0,45,2024-07-09
+CUST-00317,Gervais BV,Manufacturing,Italy,Small,2558000,65000,795.0,60,2024-04-15
+CUST-00318,Kraushaar GmbH & Co. KG,INFORMATION TECHNOLOGY,United Kingdom,Micro,952000,5000,700.0,30,2024-07-22
+CUST-00319,Ordina,TRANSPORTATION & LOGISTICS,Germany,Mid-Market,5501000,85000,673.0,14,2022-08-21
+CUST-00320,Förster,Public Sector & Education,Belgium,Mid-Market,10909000,200000,749.0,60,2024-09-29
+CUST-00321,van Stralen Groep,Financial Services,United Kingdom,Small,2408000,70000,850.0,30,2024-04-01
+CUST-00322,Stichting Zwijsen,Wholesale & Distribution,France,Small,2099000,65000,757.0,45,2022-05-05
+CUST-00323,Williams-Smith,Transportation & Logistics,Poland,Micro,191000,5000,543.0,60,2022-10-16
+CUST-00324,Zevenboom Groep,Wholesale & Distribution,Belgium,Mid-Market,20119000,400000,783.0,45,2024-05-28
+CUST-00325,Bolander Kruschwitz GbR,Energy & Utilities,Netherlands,Small,2106000,30000,850.0,60,2023-01-29
+CUST-00326,Wells Group,Professional Services,Netherlands,Mid-Market,11281000,150000,625.0,60,2025-10-06
+CUST-00327,Kelly Dawson and Coates,Healthcare & Pharma,Italy,Small,1749000,45000,726.0,45,2024-02-11
+CUST-00328,Smith-Harvey,Wholesale & Distribution,Netherlands,Small,1676000,30000,626.0,45,2023-07-12
+CUST-00329,  Bohnbach e.G. ,Professional Services,Poland,Micro,611000,10000,,90,2022-01-15
+CUST-00330,Schaaf AG & Co. OHG,Transportation & Logistics,Netherlands,Micro,623000,5000,660.0,90,2025-11-04
+CUST-00331,Russell-Pearson,Information Technology,Germany,Mid-Market,10737000,225000,693.0,30,2022-06-29
+CUST-00332,Hofmann AG & Co. KG,Retail & E-commerce,Italy,Small,2433000,45000,615.0,14,2023-03-28
+CUST-00333,Smith Coleman and Benson,Information Technology,Germany,Small,1758000,20000,539.0,30,2025-12-14
+CUST-00334,Brown and Sons,ENERGY & UTILITIES,Italy,Enterprise,94622000,1500000,632.0,14,2023-12-08
+CUST-00335,Bachmann Gertz GbR,Retail & E-commerce,Netherlands,Enterprise,41289000,800000,791.0,30,2022-07-22
+CUST-00336,Cox PLC,Professional Services,France,Mid-Market,10678000,200000,692.0,30,2023-11-07
+CUST-00337,Collins Parkin and Evans,Retail & E-commerce,France,Micro,324000,5000,578.0,30,2022-08-28
+CUST-00338,Mentzel GmbH & Co. OHG,Information Technology,Poland,Small,3575000,25000,674.0,30,2023-10-03
+CUST-00339,Thomas Gill and Taylor,Construction,Netherlands,Mid-Market,6552000,150000,710.0,14,2024-02-15
+CUST-00340,Mielcarek Seifert AG,Financial Services,Germany,Small,2623000,60000,680.0,30,2026-03-30
+CUST-00341,Baker-Pickering,Retail & E-commerce,United Kingdom,Micro,622000,10000,614.0,30,2023-03-01
+CUST-00342,  Edwards-Williams ,Public Sector & Education,Ireland,Mid-Market,10329000,75000,562.0,60,2023-08-02
+CUST-00343,Jenkins-Collins,,Italy,Small,1991000,20000,773.0,45,2022-06-07
+CUST-00344,Koninklijke van der Hoeven,Professional Services,Italy,Small,1418000,15000,700.0,45,2022-05-30
+CUST-00345,  Conclusion ,Healthcare & Pharma,France,Enterprise,121417000,2500000,786.0,45,2024-08-29
+CUST-00346,Dippel Tintzmann AG,Healthcare & Pharma,France,Small,1720000,35000,722.0,45,2023-02-13
+CUST-00347,Wilmsen,Public Sector & Education,Italy,Small,1962000,65000,814.0,90,2024-04-13
+CUST-00348,Hande,Hospitality & Leisure,Poland,Small,1261000,20000,832.0,30,2024-06-20
+CUST-00349,Teva Pharmaceuticals,Professional Services,Italy,Small,2028000,40000,775.0,30,2023-08-31
+CUST-00350,Cook-Price,Retail & E-commerce,Italy,Micro,423000,5000,615.0,60,2024-02-08
+CUST-00351,Tillmanno NV,Professional Services,Poland,Mid-Market,16040000,175000,726.0,45,2024-10-19
+CUST-00352,Koninklijke Kathagen,Retail & E-commerce,Netherlands,Mid-Market,8282000,150000,595.0,30,2023-06-03
+CUST-00353,Börner Conradi AG,PROFESSIONAL SERVICES,Germany,Micro,318000,5000,739.0,30,2023-06-14
+CUST-00354,Glover-Hicks,Professional Services,Ireland,Small,1340000,10000,696.0,30,2022-06-05
+CUST-00355,Howard Andrews and Moore,Wholesale & Distribution,France,Mid-Market,5896000,40000,694.0,30,2023-10-01
+CUST-00356,Langern GmbH,WHOLESALE & DISTRIBUTION,Netherlands,Micro,333000,10000,702.0,45,2025-04-25
+CUST-00357,Ullmann Birnbaum GmbH,Healthcare & Pharma,Belgium,Small,1814000,35000,699.0,45,2023-02-17
+CUST-00358,Kitzmann Döhn KG,Healthcare & Pharma,United Kingdom,Small,3532000,70000,683.0,45,2023-08-31
+CUST-00359,Förster OHG mbH,Wholesale & Distribution,Italy,Mid-Market,10506000,200000,672.0,45,2024-10-10
+CUST-00360,Hak & Westermann,Professional Services,Italy,Micro,285000,5000,686.0,30,2024-04-07
+CUST-00361,Drewes Wiek GbR,Financial Services,Netherlands,Small,4249000,75000,627.0,30,2025-05-27
+CUST-00362,Lorch KG,Retail & E-commerce,Belgium,Small,3337000,75000,666.0,30,2024-05-13
+CUST-00363,Täsche,Retail & E-commerce,Netherlands,Small,2964000,25000,680.0,30,2024-08-07
+CUST-00364,Lamotte NV,Construction,Poland,Micro,256000,5000,493.0,60,2023-03-19
+CUST-00365,Kambs Killer AG,Professional Services,Netherlands,Small,1177000,15000,744.0,60,2025-12-27
+CUST-00366,Sullivan Group,Manufacturing,United Kingdom,Small,5003000,65000,710.0,60,2022-09-12
+CUST-00367,Cox Inc,Healthcare & Pharma,France,Micro,616000,5000,622.0,45,2025-06-04
+CUST-00368,Hill Patel and Price,,United Kingdom,Micro,431000,5000,609.0,45,2023-05-12
+CUST-00369,Webster-Duncan,Transportation & Logistics,France,Micro,550000,5000,663.0,45,2025-03-26
+CUST-00370,Caspar,Financial Services,United Kingdom,Small,3892000,80000,834.0,45,2022-06-28
+CUST-00371,Fraser PLC,Healthcare & Pharma,United Kingdom,Micro,428000,10000,679.0,45,2022-12-05
+CUST-00372,Reeves Williams and Douglas,Transportation & Logistics,Netherlands,Enterprise,60329000,700000,850.0,45,2022-04-09
+CUST-00373,Liebelt Heydrich AG & Co. OHG,Manufacturing,Germany,Small,3509000,55000,608.0,60,2022-08-02
+CUST-00374,Kaul GmbH & Co. KG,Transportation & Logistics,France,Mid-Market,4745000,125000,747.0,45,2025-10-13
+CUST-00375,Davies-Wright,Retail & E-commerce,Germany,Enterprise,59816000,375000,630.0,30,2023-10-18
+CUST-00376,Jäntsch,Retail & E-commerce,Spain,Micro,268000,5000,774.0,30,2023-12-26
+CUST-00377,Byrne PLC,Financial Services,Germany,Small,1755000,55000,783.0,30,2022-06-17
+CUST-00378,Martin and Sons,MANUFACTURING,Italy,Mid-Market,9311000,90000,698.0,60,2023-10-21
+CUST-00379,Harris-O'Neill,Manufacturing,Netherlands,Small,2931000,25000,746.0,60,2023-11-28
+CUST-00380,Kent-Wilson,Information Technology,Spain,Small,1735000,55000,788.0,14,2025-02-20
+CUST-00381,Klapp,Wholesale & Distribution,Netherlands,Small,1661000,35000,681.0,45,2022-06-03
+CUST-00382,Taylor-Thomas,Financial Services,France,Micro,657000,10000,573.0,30,2026-05-22
+CUST-00383,Woodward-Taylor,Healthcare & Pharma,Germany,Small,1417000,25000,691.0,45,2023-10-13
+CUST-00384,Ruppersberger Lachmann Stiftung & Co. KG,Wholesale & Distribution,United Kingdom,Enterprise,90256000,1800000,646.0,45,2025-04-09
+CUST-00385,Hoffmann Drewes GmbH,Manufacturing,Netherlands,Enterprise,149434000,2500000,700.0,60,2024-01-29
+CUST-00386,Thompson-May,Public Sector & Education,Italy,Micro,491000,10000,695.0,60,2025-03-12
+CUST-00387,Stichting van Embden,Information Technology,France,Mid-Market,8923000,225000,755.0,60,2025-06-12
+CUST-00388,Williams Group,Public Sector & Education,Sweden,Small,2396000,65000,,60,2024-07-24
+CUST-00389,Kroker GmbH,Retail & E-commerce,United Kingdom,Mid-Market,3567000,60000,728.0,30,2023-06-07
+CUST-00390,Hartung Kade e.G.,Energy & Utilities,France,Micro,901000,10000,607.0,90,2023-07-14
+CUST-00391,Dennis Inc,Professional Services,Italy,Enterprise,261748000,2500000,810.0,30,2024-03-04
+CUST-00392,Royal Joosten,Retail & E-commerce,Netherlands,Mid-Market,8409000,125000,670.0,30,2024-07-12
+CUST-00393,Lane and Sons,Professional Services,United Kingdom,Micro,335000,5000,720.0,30,2023-01-10
+CUST-00394,Gould Carter and Tucker,Information Technology,Germany,Micro,680000,10000,694.0,30,2024-05-14
+CUST-00395,Mitschke Wende KG,Construction,Spain,Mid-Market,15837000,275000,636.0,60,2022-11-04
+CUST-00396,Stiffel Rosemann KGaA,Manufacturing,Netherlands,Micro,926000,10000,628.0,60,2024-10-10
+CUST-00397,Junitz,Healthcare & Pharma,Belgium,Small,947000,5000,728.0,45,2023-01-27
+CUST-00398,Flantz Mans AG,Transportation & Logistics,United Kingdom,Mid-Market,10305000,100000,670.0,45,2025-01-18
+CUST-00399,Sandd,Manufacturing,Belgium,Small,6776000,65000,677.0,60,2022-08-19
+CUST-00400,Royal Coret,Manufacturing,Netherlands,Small,3107000,90000,815.0,60,2023-03-29
+CUST-00401,Thatcher NV,Transportation & Logistics,Belgium,Small,1017000,20000,822.0,45,2023-02-05
+CUST-00402,Coret-Coredo NV,Financial Services,Italy,Micro,728000,5000,653.0,30,2025-03-11
+CUST-00403,Galenzone Groep,Healthcare & Pharma,Netherlands,Enterprise,36718000,900000,749.0,30,2024-11-30
+CUST-00404,van Ham Groep,Retail & E-commerce,Germany,Small,2938000,15000,604.0,30,2024-12-21
+CUST-00405,  Jungfer KG ,Public Sector & Education,Ireland,Micro,331000,5000,679.0,60,2025-08-28
+CUST-00406,Dachgelt & van Hamaland,,Sweden,Micro,663000,10000,603.0,30,2025-04-29
+CUST-00407,Robinson-Short,Transportation & Logistics,Netherlands,Enterprise,33360000,0,811.0,14,2024-02-12
+CUST-00408,Benthin GbR,Energy & Utilities,France,Micro,554000,15000,784.0,60,2024-08-13
+CUST-00409,Mangold Pruschke GmbH & Co. OHG,Retail & E-commerce,Netherlands,Mid-Market,17344000,325000,638.0,30,2024-07-15
+CUST-00410,  Knappe GmbH ,Public Sector & Education,Sweden,Mid-Market,10706000,175000,585.0,14,2024-11-15
+CUST-00411,GVB Amsterdam,Professional Services,Belgium,Mid-Market,5527000,35000,648.0,30,2024-06-14
+CUST-00412,Versluijs BV,Professional Services,Germany,Enterprise,25317000,475000,644.0,30,2023-09-05
+CUST-00413,de Jonge NV,Retail & E-commerce,Germany,Mid-Market,3828000,85000,726.0,30,2025-01-28
+CUST-00414,Vermeulen & Evers,Financial Services,France,Enterprise,43287000,550000,796.0,30,2023-12-06
+CUST-00415,Faust,Construction,Netherlands,Micro,395000,5000,613.0,90,2025-07-23
+CUST-00416,Royal de Marduras,Hospitality & Leisure,Italy,Mid-Market,9669000,150000,755.0,45,2025-02-03
+CUST-00417,Walters Cunningham and Moore,Retail & E-commerce,Belgium,Small,1434000,35000,704.0,30,2023-04-09
+CUST-00418,Eckbauer Steckel Stiftung & Co. KG,Healthcare & Pharma,France,Small,4203000,85000,738.0,45,2024-07-07
+CUST-00419,Putz,Retail & E-commerce,Italy,Mid-Market,6434000,70000,582.0,30,2025-11-06
+CUST-00420,Davies Buckley and Brown,Financial Services,Netherlands,Enterprise,75577000,800000,754.0,30,2022-09-17
+CUST-00421,Miltenburg & Vrancken,Professional Services,Netherlands,Mid-Market,4373000,150000,850.0,60,2023-01-05
+CUST-00422,Nijman & Jacobs,Construction,Belgium,Small,2267000,35000,650.0,60,2023-01-16
+CUST-00423,Warmer,Construction,Spain,Small,3529000,20000,706.0,60,2022-07-18
+CUST-00424,Speer GmbH,CONSTRUCTION,Netherlands,Small,754000,5000,689.0,30,2022-06-13
+CUST-00425,Schenk GmbH,Professional Services,Italy,Small,1250000,25000,657.0,14,2022-08-27
+CUST-00426,Farrell Ltd,Healthcare & Pharma,Belgium,Small,3719000,35000,716.0,45,2024-02-28
+CUST-00427,Ullmann GmbH & Co. KG,Hospitality & Leisure,France,Micro,161000,5000,614.0,60,2023-05-27
+CUST-00428,Hargreaves-Peters,Energy & Utilities,France,Micro,913000,20000,763.0,60,2024-12-08
+CUST-00429,Royal van Haeften,Construction,Netherlands,Mid-Market,13087000,175000,773.0,60,2023-05-30
+CUST-00430,Smith Morgan and McKenzie,Healthcare & Pharma,Germany,Small,2314000,40000,686.0,45,2023-06-26
+CUST-00431,Davies-Tyler,Financial Services,Spain,Enterprise,116594000,1600000,794.0,30,2026-01-26
+CUST-00432,Avery Dennison,Healthcare & Pharma,Germany,Small,4536000,150000,802.0,45,2025-06-01
+CUST-00433,  Strukton ,Information Technology,France,Micro,1170000,25000,669.0,30,2026-01-05
+CUST-00434,Fritsch Gute e.V.,Energy & Utilities,Sweden,Micro,688000,5000,597.0,30,2025-05-14
+CUST-00435,Hermann AG,Construction,Netherlands,Micro,296000,5000,664.0,60,2023-05-25
+CUST-00436,Köhler Röhrdanz AG,Retail & E-commerce,Belgium,Enterprise,35820000,725000,794.0,30,2022-12-13
+CUST-00437,Ebert,Retail & E-commerce,Germany,Micro,687000,15000,624.0,30,2023-07-30
+CUST-00438,Knoers NV,Wholesale & Distribution,Netherlands,Small,1244000,20000,710.0,14,2025-02-03
+CUST-00439,van Emmelen & Geerling,INFORMATION TECHNOLOGY,Sweden,Enterprise,56877000,900000,689.0,30,2023-10-16
+CUST-00440,Young-Begum,Professional Services,Ireland,Enterprise,50291000,1700000,839.0,14,2026-02-11
+CUST-00441,de Smit Groep,Energy & Utilities,Germany,Micro,564000,5000,799.0,60,2023-11-01
+CUST-00442,de Jong & Everts,Retail & E-commerce,Sweden,Micro,502000,10000,745.0,30,2023-10-25
+CUST-00443,Boer & Uphaus,Information Technology,Netherlands,Micro,1543000,15000,766.0,30,2022-11-02
+CUST-00444,Brooks James and Khan,Retail & E-commerce,Ireland,Micro,419000,10000,735.0,30,2025-11-27
+CUST-00445,Jones Richards and Howe,Transportation & Logistics,Italy,Micro,327000,5000,631.0,45,2023-02-21
+CUST-00446,Stevens-Burrows,Information Technology,Netherlands,Small,2962000,80000,712.0,30,2024-04-27
+CUST-00447,Sire BV,Public Sector & Education,France,Mid-Market,11382000,175000,720.0,60,2022-12-30
+CUST-00448,Bruynzeels BV,Professional Services,Italy,Small,2553000,20000,700.0,30,2024-05-09
+CUST-00449,DHL,Construction,Germany,Small,1629000,50000,806.0,45,2022-10-31
+CUST-00450,Anderson-Brown,Professional Services,Germany,Micro,316000,10000,738.0,30,2025-12-14
+CUST-00451,Hornich GmbH & Co. KG,Construction,United Kingdom,Mid-Market,3385000,95000,850.0,60,2023-06-03
+CUST-00452,Parsons Tyler and Kay,Financial Services,Netherlands,Small,1361000,30000,706.0,30,2024-03-28
+CUST-00453,Pruschke GmbH,Information Technology,Netherlands,Mid-Market,4279000,60000,794.0,30,2023-06-03
+CUST-00454,Dunn Fitzgerald and Buckley,Retail & E-commerce,Germany,Enterprise,73195000,1900000,850.0,30,2022-01-30
+CUST-00455,Wong-Thomas,Retail & E-commerce,Spain,Small,1040000,5000,684.0,90,2023-09-22
+CUST-00456,Koninklijke Beijring,Retail & E-commerce,Germany,Micro,778000,10000,710.0,30,2023-10-02
+CUST-00457,Weerdenburg BV,Public Sector & Education,Belgium,Micro,516000,10000,591.0,90,2022-10-06
+CUST-00458,Schottin,Manufacturing,Netherlands,Small,2197000,55000,761.0,60,2023-10-05
+CUST-00459,Newman Ross and Thomas,Healthcare & Pharma,Netherlands,Enterprise,46689000,700000,850.0,45,2024-12-21
+CUST-00460,Seifert Gertz e.G.,Professional Services,United Kingdom,Small,1841000,15000,643.0,60,2024-12-23
+CUST-00461,Textor Naser KGaA,Professional Services,Netherlands,Mid-Market,4950000,100000,644.0,30,2022-04-16
+CUST-00462,Collins Group,RETAIL & E-COMMERCE,United Kingdom,Small,1210000,10000,750.0,30,2024-02-13
+CUST-00463,Lawson-James,Public Sector & Education,Germany,Micro,868000,10000,691.0,90,2024-10-08
+CUST-00464,McDonald-Lewis,Transportation & Logistics,United Kingdom,Small,1861000,20000,701.0,60,2022-08-22
+CUST-00465,Herrmann Beier e.G.,Professional Services,Germany,Small,1307000,10000,837.0,30,2022-06-30
+CUST-00466,Hörle GmbH,Information Technology,Italy,Small,2551000,45000,847.0,30,2025-06-01
+CUST-00467,Ross Harvey and Chan,Professional Services,Netherlands,Small,1440000,40000,751.0,30,2024-01-15
+CUST-00468,Engie Services,Public Sector & Education,Poland,Micro,604000,5000,675.0,60,2024-11-22
+CUST-00469,Stichting van Voorst,Retail & E-commerce,Germany,Mid-Market,6153000,100000,716.0,30,2023-08-13
+CUST-00470,Koch Pohl GbR,Wholesale & Distribution,Netherlands,Micro,1348000,20000,609.0,45,2023-06-08
+CUST-00471,Douglas Crawford and Turner,Manufacturing,France,Enterprise,58312000,900000,664.0,60,2022-05-17
+CUST-00472,Harris Webb and Mills,Wholesale & Distribution,Netherlands,Micro,1069000,15000,572.0,45,2024-08-27
+CUST-00473,Koninklijke van Clootwijck,Retail & E-commerce,Belgium,Micro,406000,5000,673.0,30,2022-04-06
+CUST-00474,Williams Williams and Wood,Retail & E-commerce,Italy,Small,2478000,45000,694.0,30,2022-12-10
+CUST-00475,Abbott,Transportation & Logistics,Italy,Small,2166000,25000,575.0,45,2025-10-18
+CUST-00476,Bruder OHG mbH,Transportation & Logistics,France,Small,2555000,0,736.0,30,2024-03-16
+CUST-00477,Knappe Peukert e.V.,Manufacturing,Ireland,Small,1730000,30000,667.0,60,2022-10-15
+CUST-00478,Freudenberger,Professional Services,Belgium,Enterprise,85880000,2300000,778.0,30,2023-01-22
+CUST-00479,Baker Ltd,Professional Services,Netherlands,Small,3004000,25000,694.0,30,2024-06-24
+CUST-00480,Holthuis BV,Manufacturing,Italy,Small,2184000,45000,702.0,60,2025-11-18
+CUST-00481,Owen Cooper and Swift,Manufacturing,Netherlands,Small,2456000,65000,801.0,60,2023-10-18
+CUST-00482,Stiebitz GmbH & Co. KG,RETAIL & E-COMMERCE,Netherlands,Micro,350000,5000,730.0,30,2025-09-24
+CUST-00483,Koninklijke Ellis,Professional Services,Netherlands,Small,1250000,30000,700.0,30,2022-12-13
+CUST-00484,Radisch GmbH,Transportation & Logistics,Germany,Micro,860000,5000,607.0,45,2023-04-16
+CUST-00485,Royal Schipper,Construction,Germany,Small,1020000,10000,704.0,60,2024-02-23
+CUST-00486,Payne and Sons,MANUFACTURING,Germany,Micro,391000,10000,732.0,60,2023-11-12
+CUST-00487,Continental Bakeries,Wholesale & Distribution,France,Enterprise,172916000,2000000,714.0,45,2025-07-17
+CUST-00488,Hesse e.G.,Hospitality & Leisure,Spain,Small,1612000,25000,763.0,30,2022-12-02
+CUST-00489,Bayer,Professional Services,Sweden,Mid-Market,18458000,250000,698.0,30,2024-09-26
+CUST-00490,Täsche Noack AG & Co. OHG,Professional Services,Netherlands,Small,1199000,20000,619.0,30,2022-09-23
+CUST-00491,Davis Group,Information Technology,Netherlands,Micro,515000,5000,527.0,30,2024-02-16
+CUST-00492,Williams Nicholson and Richardson,Professional Services,France,Mid-Market,5281000,125000,736.0,30,2023-11-02
+CUST-00493,Royal Die Bont,PROFESSIONAL SERVICES,Netherlands,Small,1520000,35000,716.0,45,2022-06-07
+CUST-00494,Hoffmann,Transportation & Logistics,Germany,Mid-Market,3599000,50000,620.0,45,2025-09-07
+CUST-00495,Kuipers & Wolzak,Healthcare & Pharma,United Kingdom,Small,2949000,55000,614.0,45,2025-11-09
+CUST-00496,Eberhardt AG & Co. OHG,Wholesale & Distribution,Spain,Small,2450000,50000,686.0,45,2025-07-08
+CUST-00497,Pearson Inc,Manufacturing,Netherlands,Mid-Market,11690000,175000,726.0,60,2026-01-13
+CUST-00498,Koninklijke van het Heerenveen,Professional Services,United Kingdom,Small,1228000,30000,680.0,30,2024-09-02
+CUST-00499,Young Collins and Matthews,Manufacturing,United Kingdom,Small,1693000,30000,725.0,60,2026-04-06
+CUST-00500,Naser,Wholesale & Distribution,Italy,Small,2880000,20000,727.0,45,2025-08-22
+CUST-00501,Wilmsen Lange KG,INFORMATION TECHNOLOGY,Germany,Small,1235000,15000,,90,2023-01-08
+CUST-00502,Page Ltd,Financial Services,Spain,Enterprise,114159000,2300000,,30,2025-06-15
+CUST-00503,Hall-Weston,Financial Services,Spain,Small,5965000,65000,758.0,30,2023-02-21
+CUST-00504,Dawson Clayton and Morgan,Wholesale & Distribution,Netherlands,Small,3900000,95000,831.0,45,2022-03-19
+CUST-00505,Hoelen Groep,Wholesale & Distribution,United Kingdom,Mid-Market,5417000,95000,825.0,90,2024-03-18
+CUST-00506,O'Brien-Stanley,Healthcare & Pharma,United Kingdom,Small,1809000,35000,751.0,45,2025-12-10
+CUST-00507,Kensy GmbH & Co. OHG,Transportation & Logistics,Germany,Mid-Market,9668000,70000,773.0,45,2023-07-11
+CUST-00508,Prinsen BV,Energy & Utilities,Belgium,Small,2791000,60000,684.0,60,2025-06-24
+CUST-00509,Höfig,Wholesale & Distribution,Belgium,Micro,283000,5000,752.0,45,2024-07-17
+CUST-00510,Stokes Ashton and Kerr,RETAIL & E-COMMERCE,Spain,Mid-Market,10569000,95000,710.0,30,2022-05-08
+CUST-00511,Howarth Nash and Slater,Construction,Netherlands,Micro,374000,5000,,60,2025-05-27
+CUST-00512,Kallert,Energy & Utilities,Belgium,Micro,1675000,25000,683.0,60,2024-05-04
+CUST-00513,Baum AG,Construction,Netherlands,Small,1378000,20000,604.0,60,2024-08-02
+CUST-00514,Vaughan Pritchard and Kelly,Transportation & Logistics,United Kingdom,Mid-Market,13528000,200000,681.0,45,2024-02-14
+CUST-00515,Schönland Schwital AG,Transportation & Logistics,United Kingdom,Mid-Market,4522000,35000,730.0,45,2025-03-01
+CUST-00516,Royal Stettyn,Retail & E-commerce,Belgium,Micro,279000,5000,675.0,60,2023-01-06
+CUST-00517,le Floch & Sprong,Transportation & Logistics,France,Micro,551000,10000,706.0,45,2023-09-30
+CUST-00518,Cosman BV,Information Technology,Germany,Enterprise,118611000,1000000,733.0,14,2023-08-01
+CUST-00519,Coop Nederland,Construction,Germany,Micro,244000,5000,686.0,60,2026-01-21
+CUST-00520,Voortman & Jdotte,Healthcare & Pharma,Spain,Micro,559000,10000,714.0,45,2026-06-29
+CUST-00521,Royal Weijland,Energy & Utilities,Netherlands,Micro,380000,5000,670.0,60,2023-04-19
+CUST-00522,Zwijsen & van den Berg,Manufacturing,Spain,Small,2253000,45000,850.0,30,2023-10-31
+CUST-00523,Juncken GbR,Retail & E-commerce,United Kingdom,Mid-Market,12950000,175000,673.0,30,2026-01-02
+CUST-00524,Ruijs NV,Professional Services,Poland,Mid-Market,5845000,70000,612.0,30,2022-12-27
+CUST-00525,Glover LLC,Retail & E-commerce,Germany,Mid-Market,7944000,55000,691.0,30,2023-03-26
+CUST-00526,De Heus Diervoeders,Manufacturing,Belgium,Micro,359000,5000,491.0,30,2025-02-20
+CUST-00527,McDonald-Atkinson,Public Sector & Education,Netherlands,Small,1592000,50000,790.0,90,2022-12-06
+CUST-00528,Stephenson PLC,Public Sector & Education,Sweden,Small,4168000,90000,746.0,14,2022-09-27
+CUST-00529,  Stena Line ,HEALTHCARE & PHARMA,United Kingdom,Micro,571000,10000,683.0,45,2024-09-21
+CUST-00530,ING,Transportation & Logistics,United Kingdom,Micro,254000,0,670.0,45,2022-11-01
+CUST-00531,Lowe-Morgan,Information Technology,Spain,Small,1740000,0,759.0,45,2023-12-17
+CUST-00532,Ingram Bentley and Hughes,Information Technology,Germany,Micro,237000,5000,642.0,30,2023-03-15
+CUST-00533,Hagendoorn NV,Manufacturing,France,Small,1614000,10000,610.0,60,2022-08-04
+CUST-00534,Wood-Miller,Professional Services,Italy,Mid-Market,13112000,95000,633.0,30,2025-08-05
+CUST-00535,de Wit BV,Construction,Netherlands,Micro,353000,5000,642.0,60,2024-09-21
+CUST-00536,Stichting de Jonge,Retail & E-commerce,Sweden,Small,3822000,55000,630.0,30,2025-04-07
+CUST-00537,Wieloch Rogner GbR,Wholesale & Distribution,Poland,Mid-Market,10215000,75000,705.0,45,2023-12-17
+CUST-00538,Schmidt,Retail & E-commerce,Ireland,Mid-Market,8743000,65000,657.0,45,2024-05-04
+CUST-00539,Simpson Group,Retail & E-commerce,Italy,Mid-Market,11857000,250000,734.0,45,2023-03-22
+CUST-00540,Royal Wutke,Energy & Utilities,Germany,Small,986000,15000,672.0,60,2024-07-26
+CUST-00541,Foster Group,Public Sector & Education,France,Mid-Market,11206000,175000,617.0,60,2023-10-16
+CUST-00542,Bien AG,WHOLESALE & DISTRIBUTION,Netherlands,Micro,519000,5000,701.0,45,2024-05-05
+CUST-00543,Ross Jones and Murphy,Energy & Utilities,Spain,Small,5201000,125000,795.0,60,2022-10-16
+CUST-00544,Etzold,Public Sector & Education,Netherlands,Micro,785000,25000,766.0,60,2022-12-07
+CUST-00545,Stichting de Nijs,Retail & E-commerce,Poland,Small,1140000,15000,605.0,60,2023-02-18
+CUST-00546,Jacob,Manufacturing,Germany,Small,3981000,35000,666.0,60,2023-11-01
+CUST-00547,Patberg Pechel KG,Manufacturing,Netherlands,Micro,531000,10000,712.0,60,2026-01-10
+CUST-00548,Koninklijke Bekbergen,Construction,Netherlands,Mid-Market,5028000,45000,605.0,60,2024-03-16
+CUST-00549,Royal Hanegraaff,Information Technology,United Kingdom,Small,2135000,15000,739.0,30,2022-08-17
+CUST-00550,Royal Blonk,Manufacturing,Netherlands,Micro,545000,5000,669.0,60,2024-10-19
+CUST-00551,Hettner Sölzer e.V.,Wholesale & Distribution,Netherlands,Micro,1061000,20000,659.0,45,2022-11-30
+CUST-00552,Heidrich,Retail & E-commerce,Netherlands,Small,2056000,15000,566.0,30,2024-09-21
+CUST-00553,Säuberlich GmbH & Co. KGaA,Retail & E-commerce,Germany,Small,1948000,30000,592.0,30,2025-02-25
+CUST-00554,Johnson Bibi and Gray,FINANCIAL SERVICES,Sweden,Small,3730000,60000,712.0,30,2023-02-16
+CUST-00555,Smith Allen and Harrison,Construction,Belgium,Micro,615000,10000,689.0,60,2022-07-04
+CUST-00556,Marshall-Craig,Hospitality & Leisure,Germany,Mid-Market,8850000,55000,700.0,30,2024-03-13
+CUST-00557,Wähner Vogt AG,Transportation & Logistics,Netherlands,Enterprise,116727000,1900000,659.0,45,2025-01-20
+CUST-00558,Pohl AG & Co. OHG,Wholesale & Distribution,Netherlands,Small,2746000,20000,659.0,45,2023-05-21
+CUST-00559,Spieß Müller GmbH & Co. OHG,Professional Services,Germany,Small,1535000,20000,653.0,30,2024-01-11
+CUST-00560,Stichting van Laarhoven,Wholesale & Distribution,Netherlands,Mid-Market,18624000,225000,718.0,45,2022-10-08
+CUST-00561,Ritter Klapp OHG mbH,,Netherlands,Enterprise,48037000,675000,701.0,60,2023-07-07
+CUST-00562,Seifert,Hospitality & Leisure,Netherlands,Small,1273000,20000,679.0,30,2022-06-29
+CUST-00563,Schmidt Nette AG & Co. OHG,Energy & Utilities,Germany,Mid-Market,30852000,175000,677.0,60,2023-06-08
+CUST-00564,Doherty-Wilson,Professional Services,Spain,Mid-Market,14750000,175000,696.0,30,2023-07-23
+CUST-00565,Royal Meijer,Professional Services,Netherlands,Mid-Market,7083000,250000,850.0,30,2022-09-30
+CUST-00566,Inalfa,Information Technology,United Kingdom,Small,1646000,15000,772.0,30,2022-09-08
+CUST-00567,van der Sande NV,Healthcare & Pharma,United Kingdom,Micro,1068000,10000,609.0,14,2023-01-02
+CUST-00568,Stichting Slingerland,Construction,Poland,Micro,539000,5000,600.0,60,2025-06-03
+CUST-00569,Nolan-Hooper,Manufacturing,Netherlands,Small,2748000,45000,771.0,60,2023-06-28
+CUST-00570,Royal van Oudewater,Wholesale & Distribution,Italy,Small,1893000,30000,617.0,90,2025-07-24
+CUST-00571,Finch LLC,Transportation & Logistics,Poland,Small,1844000,15000,601.0,45,2022-11-02
+CUST-00572,Richards PLC,Energy & Utilities,Ireland,Small,2846000,45000,710.0,60,2023-06-16
+CUST-00573,Bentley PLC,Wholesale & Distribution,Italy,Small,1650000,35000,733.0,45,2022-11-16
+CUST-00574,Barnes Spencer and Sheppard,Healthcare & Pharma,Netherlands,Mid-Market,11772000,150000,719.0,30,2026-05-26
+CUST-00575,Jacobs BV,Energy & Utilities,Sweden,Micro,798000,20000,715.0,45,2024-05-10
+CUST-00576,Ladeck KGaA,Wholesale & Distribution,Italy,Micro,448000,10000,,45,2023-11-29
+CUST-00577,Ericsson Telecommunicatie,Financial Services,Netherlands,Mid-Market,19352000,175000,702.0,30,2022-07-05
+CUST-00578,Potter-Berry,Professional Services,Netherlands,Mid-Market,12696000,175000,718.0,30,2022-07-26
+CUST-00579,Allen Wilkinson and Wood,Energy & Utilities,Sweden,Enterprise,162055000,1800000,727.0,60,2023-09-05
+CUST-00580,Fletcher and Sons,Manufacturing,Netherlands,Mid-Market,10594000,125000,757.0,60,2022-04-14
+CUST-00581,Greenwood-Birch,Wholesale & Distribution,Spain,Mid-Market,14983000,175000,620.0,45,2022-05-27
+CUST-00582,Bender Anders GmbH,Wholesale & Distribution,Germany,Small,2221000,45000,755.0,45,2022-11-16
+CUST-00583,Döring,RETAIL & E-COMMERCE,Spain,Small,1094000,20000,797.0,30,2023-01-17
+CUST-00584,Koninklijke van der Sande,Manufacturing,Netherlands,Micro,808000,10000,641.0,90,2022-11-10
+CUST-00585,Eimer Pärtzelt GmbH & Co. KG,Financial Services,Spain,Small,2758000,35000,720.0,30,2026-01-28
+CUST-00586,Heerschop & Verheuvel,Professional Services,France,Enterprise,197907000,2500000,715.0,30,2024-03-13
+CUST-00587,Nicholls Smith and Skinner,Retail & E-commerce,Poland,Small,3214000,75000,691.0,30,2024-06-07
+CUST-00588,Zobel Hübel KG,TRANSPORTATION & LOGISTICS,Netherlands,Small,2146000,15000,719.0,45,2025-03-09
+CUST-00589,Gertz KG,Retail & E-commerce,Netherlands,Micro,495000,10000,641.0,30,2025-08-18
+CUST-00590,Loos Pieper GmbH,Construction,Netherlands,Micro,405000,5000,648.0,60,2023-07-10
+CUST-00591,King-Gallagher,Financial Services,Netherlands,Micro,408000,10000,722.0,30,2025-04-15
+CUST-00592,Turnbull-Smith,Manufacturing,Ireland,Micro,273000,5000,750.0,60,2024-10-09
+CUST-00593,Nationale Nederlanden,Transportation & Logistics,Netherlands,Enterprise,33090000,600000,622.0,45,2022-04-16
+CUST-00594,Koninklijke Stettyn,Professional Services,Netherlands,Small,1408000,15000,780.0,60,2026-01-22
+CUST-00595,Ruppersberger,Construction,Italy,Mid-Market,2928000,35000,665.0,60,2022-11-18
+CUST-00596,Lambert-Marshall,Transportation & Logistics,Germany,Mid-Market,6260000,175000,717.0,45,2023-08-24
+CUST-00597,Iqbal Parkes and Stevenson,Information Technology,Netherlands,Micro,435000,5000,695.0,30,2022-10-27
+CUST-00598,Winkler,Professional Services,United Kingdom,Micro,321000,5000,758.0,30,2023-08-18
+CUST-00599,Speijer NV,Public Sector & Education,Germany,Mid-Market,7587000,225000,850.0,60,2022-04-23
+CUST-00600,Hartmann AG & Co. KG,Professional Services,Italy,Micro,304000,5000,682.0,30,2025-01-22
+CUST-00601,van Hostaden & de Bont,Wholesale & Distribution,United Kingdom,Mid-Market,23163000,350000,,45,2023-01-12
+CUST-00602,Cargill,Healthcare & Pharma,Germany,Micro,745000,20000,820.0,60,2024-04-07
+CUST-00603,Harloff,Financial Services,France,Small,2079000,40000,691.0,30,2026-06-25
+CUST-00604,Mitchell Wong and Reeves,Information Technology,Poland,Mid-Market,9479000,75000,661.0,30,2025-04-24
+CUST-00605,Stichting Heerkens,Public Sector & Education,Germany,Micro,502000,10000,,60,2023-10-04
+CUST-00606,Cooke Howell and Wilkinson,Healthcare & Pharma,Spain,Micro,391000,10000,684.0,45,2022-07-13
+CUST-00607,Davis-Williams,Energy & Utilities,Germany,Enterprise,62269000,1600000,733.0,60,2022-03-15
+CUST-00608,Trupp KG,Retail & E-commerce,France,Micro,697000,5000,,90,2023-05-25
+CUST-00609,van de Velden NV,Information Technology,Spain,Small,1668000,10000,617.0,30,2023-09-28
+CUST-00610,Clarke-Allan,Manufacturing,Netherlands,Small,1563000,25000,595.0,60,2025-09-03
+CUST-00611,Römer GmbH & Co. KG,Wholesale & Distribution,Belgium,Micro,521000,5000,679.0,45,2026-03-10
+CUST-00612,Ullrich Barkholz GmbH,Professional Services,Netherlands,Mid-Market,7497000,45000,672.0,60,2023-09-25
+CUST-00613,Molen Groep,Public Sector & Education,Spain,Mid-Market,4206000,100000,764.0,90,2024-03-19
+CUST-00614,Douglas Ltd,Public Sector & Education,France,Small,2030000,45000,827.0,45,2024-02-01
+CUST-00615,Turner McDonald and Rees,Transportation & Logistics,Germany,Mid-Market,11819000,150000,681.0,45,2023-08-05
+CUST-00616,Shupe NV,Information Technology,Netherlands,Micro,596000,5000,559.0,60,2023-01-15
+CUST-00617,Miller Ltd,Information Technology,Sweden,Micro,1327000,5000,610.0,30,2026-03-10
+CUST-00618,  Köster Kranz GmbH & Co. KG ,Manufacturing,Germany,Small,3995000,75000,650.0,60,2023-09-03
+CUST-00619,Microsoft,Retail & E-commerce,Germany,Enterprise,131815000,1600000,628.0,30,2022-10-31
+CUST-00620,Reuter,Construction,Netherlands,Micro,1326000,10000,653.0,60,2025-09-09
+CUST-00621,Taylor Iqbal and Turner,Healthcare & Pharma,France,Micro,778000,10000,688.0,45,2026-05-21
+CUST-00622,Nedermeijer & Adriaense,Wholesale & Distribution,Germany,Small,2298000,25000,756.0,45,2023-05-24
+CUST-00623,Hall-Peters,Public Sector & Education,Italy,Mid-Market,15838000,150000,769.0,60,2022-10-14
+CUST-00624,Hall and Sons,Wholesale & Distribution,United Kingdom,Micro,413000,5000,551.0,45,2024-04-28
+CUST-00625,Hehl & Bos,Public Sector & Education,Netherlands,Small,2154000,30000,624.0,60,2024-06-25
+CUST-00626,Schmiedecke Wilms AG,Manufacturing,France,Mid-Market,8963000,100000,743.0,30,2023-06-01
+CUST-00627,Rice PLC,Healthcare & Pharma,Netherlands,Small,2630000,30000,643.0,30,2024-10-12
+CUST-00628,Anderson-Campbell,Construction,Netherlands,Micro,280000,5000,705.0,30,2024-04-12
+CUST-00629,Cox Group,Wholesale & Distribution,France,Micro,390000,5000,626.0,45,2026-02-27
+CUST-00630,van der Meulen & Mol,Healthcare & Pharma,Netherlands,Small,2646000,25000,709.0,45,2025-04-08
+CUST-00631,Heath LLC,Financial Services,Poland,Small,2462000,15000,676.0,30,2022-08-19
+CUST-00632,Allen Mellor and Clements,Healthcare & Pharma,France,Mid-Market,4666000,35000,760.0,45,2024-05-29
+CUST-00633,Stettyn & Janssens,Construction,Netherlands,Small,852000,10000,594.0,60,2023-03-15
+CUST-00634,Hartung,Manufacturing,Ireland,Mid-Market,7159000,150000,720.0,60,2024-04-23
+CUST-00635,Koninklijke Dachgelder,Construction,France,Enterprise,31073000,250000,663.0,45,2025-08-06
+CUST-00636,Wähner,Retail & E-commerce,Netherlands,Small,2118000,55000,751.0,30,2024-07-06
+CUST-00637,Davies Humphreys and Parker,Information Technology,France,Small,2154000,25000,545.0,60,2023-10-23
+CUST-00638,Emerson Electric Nederland,Information Technology,Sweden,Mid-Market,15787000,70000,611.0,30,2023-06-10
+CUST-00639,Textor Lindau GmbH & Co. KG,Healthcare & Pharma,Belgium,Micro,776000,5000,,60,2022-02-21
+CUST-00640,Patel-Mitchell,Energy & Utilities,Belgium,Mid-Market,23031000,300000,832.0,60,2022-05-25
+CUST-00641,Nieuwstraten & Steenbeek,INFORMATION TECHNOLOGY,Belgium,Mid-Market,12853000,125000,792.0,30,2022-09-16
+CUST-00642,Mitschke AG,Healthcare & Pharma,Germany,Micro,608000,10000,622.0,45,2022-07-13
+CUST-00643,Lindau Roht GmbH & Co. OHG,Construction,Netherlands,Small,2367000,15000,715.0,60,2022-05-04
+CUST-00644,Smith-Martin,Hospitality & Leisure,France,Micro,468000,10000,765.0,30,2022-08-11
+CUST-00645,Mende GmbH,Professional Services,Poland,Micro,419000,5000,654.0,30,2024-08-19
+CUST-00646,Wood Bates and Phillips,Energy & Utilities,Spain,Small,4773000,125000,768.0,60,2024-09-19
+CUST-00647,Schleich,Construction,Netherlands,Micro,131000,5000,,60,2023-10-13
+CUST-00648,Kay PLC,Wholesale & Distribution,Germany,Mid-Market,9357000,150000,702.0,45,2023-08-22
+CUST-00649,Römer,Information Technology,Netherlands,Mid-Market,8518000,200000,694.0,60,2022-08-29
+CUST-00650,Kelly-Walker,Construction,Germany,Mid-Market,12688000,200000,568.0,60,2023-12-24
+CUST-00651,Meyer BV,Manufacturing,United Kingdom,Micro,1211000,20000,795.0,60,2024-08-01
+CUST-00652,Weinhold e.G.,Financial Services,Germany,Micro,334000,5000,787.0,30,2025-04-23
+CUST-00653,Mathieu & de Strigter,Information Technology,Italy,Micro,918000,15000,735.0,30,2023-10-30
+CUST-00654,Storey Bird and Hall,Hospitality & Leisure,Belgium,Micro,183000,5000,728.0,90,2025-02-18
+CUST-00655,Jäntsch Heß GmbH,Energy & Utilities,United Kingdom,Enterprise,50746000,1100000,829.0,60,2024-11-09
+CUST-00656,Mohaupt Dippel e.V.,Manufacturing,Poland,Small,2205000,35000,756.0,60,2024-05-22
+CUST-00657,Wesack Juncken AG & Co. OHG,ENERGY & UTILITIES,United Kingdom,Micro,613000,10000,649.0,60,2025-03-27
+CUST-00658,Koninklijke Bruggeman,Transportation & Logistics,Poland,Mid-Market,3966000,85000,702.0,45,2024-09-20
+CUST-00659,Weihmann AG & Co. KG,Professional Services,Italy,Small,1861000,25000,723.0,30,2024-03-25
+CUST-00660,  Fisher-Jackson ,Manufacturing,France,Micro,811000,15000,785.0,90,2024-10-24
+CUST-00661,Hübel Fliegner AG & Co. OHG,Transportation & Logistics,Germany,Micro,640000,10000,700.0,45,2022-07-06
+CUST-00662,de Gruijl & Pison,Financial Services,Germany,Small,2187000,45000,681.0,90,2023-01-27
+CUST-00663,Koninklijke van Spreuwel,Retail & E-commerce,Poland,Mid-Market,8729000,150000,695.0,30,2023-10-21
+CUST-00664,ASR Vastgoed ontwikkeling,Construction,Netherlands,Micro,371000,5000,722.0,60,2024-01-15
+CUST-00665,Geisler Etzold Stiftung & Co. KGaA,Manufacturing,Sweden,Mid-Market,25641000,350000,607.0,60,2025-09-23
+CUST-00666,Gorlitz Riehl KGaA,Information Technology,Germany,Mid-Market,2730000,30000,794.0,60,2023-07-28
+CUST-00667,Hancock Baker and Harding,Healthcare & Pharma,Spain,Mid-Market,7221000,175000,788.0,45,2022-11-20
+CUST-00668,Wieloch AG,Public Sector & Education,Germany,Micro,510000,5000,638.0,60,2025-04-17
+CUST-00669,Oosterhout & Doesburg,Transportation & Logistics,Sweden,Micro,244000,5000,691.0,45,2025-08-11
+CUST-00670,Anders AG & Co. OHG,MANUFACTURING,Netherlands,Mid-Market,10680000,250000,747.0,60,2024-08-04
+CUST-00671,Köster Bonbach KG,Retail & E-commerce,Germany,Small,1706000,40000,719.0,60,2025-06-12
+CUST-00672,Schmiedt,Professional Services,Poland,Small,1103000,20000,661.0,30,2023-06-01
+CUST-00673,  De Efteling ,Public Sector & Education,Germany,Mid-Market,10520000,150000,659.0,60,2024-06-01
+CUST-00674,Fisher Brown and Hill,Information Technology,Germany,Micro,646000,15000,748.0,30,2023-05-11
+CUST-00675,Stichting van de Biesenbos,Professional Services,Poland,Mid-Market,6392000,100000,775.0,30,2025-07-22
+CUST-00676,Losekann,Manufacturing,Italy,Enterprise,62511000,1400000,707.0,60,2023-07-07
+CUST-00677,Bell PLC,Financial Services,Netherlands,Mid-Market,11959000,350000,806.0,30,2025-04-01
+CUST-00678,Lucas PLC,Wholesale & Distribution,France,Small,2146000,20000,718.0,45,2023-04-23
+CUST-00679,Koninklijke de Strigter,Retail & E-commerce,Netherlands,Mid-Market,4061000,40000,674.0,45,2024-03-19
+CUST-00680,Schofield-Nicholls,Manufacturing,Netherlands,Small,2913000,25000,610.0,14,2023-03-22
+CUST-00681,Wilson Richardson and Baker,Construction,France,Mid-Market,6166000,40000,606.0,60,2025-01-27
+CUST-00682,Werner,Retail & E-commerce,Netherlands,Mid-Market,15677000,225000,697.0,30,2024-02-17
+CUST-00683,Stevenson Group,CONSTRUCTION,Belgium,Mid-Market,9855000,85000,650.0,45,2023-11-04
+CUST-00684,Blümel Schweitzer AG,Manufacturing,Germany,Micro,1011000,15000,630.0,14,2022-06-15
+CUST-00685,Carsten GmbH & Co. KGaA,Professional Services,Italy,Micro,225000,5000,743.0,90,2022-05-08
+CUST-00686,Royal Gepa van Bourgondië,Manufacturing,France,Micro,505000,5000,699.0,60,2024-07-01
+CUST-00687,Hein AG & Co. OHG,Manufacturing,Netherlands,Small,1473000,30000,728.0,60,2022-03-06
+CUST-00688,Mülichen,Public Sector & Education,Sweden,Small,1556000,20000,,14,2025-05-07
+CUST-00689,Eerden Groep,Information Technology,Italy,Small,3256000,60000,799.0,30,2022-07-26
+CUST-00690,  Lambregt NV ,Wholesale & Distribution,Germany,Small,3903000,60000,597.0,45,2024-10-22
+CUST-00691,Fox Ltd,Transportation & Logistics,Ireland,Mid-Market,4771000,125000,725.0,45,2024-11-06
+CUST-00692,Stamrood BV,Financial Services,Germany,Mid-Market,10484000,150000,,30,2023-10-02
+CUST-00693,Rosenow GmbH,Hospitality & Leisure,Germany,Micro,299000,5000,,30,2024-07-29
+CUST-00694,Kabus,Transportation & Logistics,Germany,Mid-Market,10409000,80000,680.0,45,2022-07-29
+CUST-00695,Emmen & van Wijland,Financial Services,Netherlands,Small,1287000,20000,589.0,30,2023-12-11
+CUST-00696,Bloch Dippel GmbH & Co. KG,Wholesale & Distribution,United Kingdom,Small,1134000,30000,807.0,45,2023-03-03
+CUST-00697,Cook PLC,Information Technology,France,Micro,607000,15000,817.0,30,2024-03-07
+CUST-00698,Wohlgemut Junken AG,Professional Services,Poland,Mid-Market,2957000,55000,683.0,14,2023-04-11
+CUST-00699,Ziegert Mende GmbH & Co. KGaA,Professional Services,Germany,Enterprise,37174000,475000,818.0,30,2023-05-06
+CUST-00700,Fisher-Patel,Transportation & Logistics,Netherlands,Mid-Market,8603000,150000,724.0,45,2024-04-13
+CUST-00701,Grant Palmer and Clements,Hospitality & Leisure,Germany,Mid-Market,7500000,150000,663.0,30,2024-12-14
+CUST-00702,Eckhardt & Fechant,Transportation & Logistics,Netherlands,Enterprise,49461000,1300000,740.0,45,2024-10-10
+CUST-00703,de Gruijter & Keltenie,Retail & E-commerce,Sweden,Small,1550000,20000,727.0,30,2025-06-17
+CUST-00704,Junck Klingelhöfer AG,Financial Services,United Kingdom,Small,3647000,75000,763.0,30,2022-04-22
+CUST-00705,Hewitt Group,Transportation & Logistics,Italy,Small,1810000,15000,634.0,45,2024-03-29
+CUST-00706,Stichting Huisman,Professional Services,Spain,Enterprise,33298000,1000000,756.0,30,2025-07-19
+CUST-00707,Crawford PLC,HEALTHCARE & PHARMA,Germany,Micro,562000,10000,820.0,60,2025-10-14
+CUST-00708,Ladeck,Healthcare & Pharma,Netherlands,Small,2614000,55000,713.0,45,2023-05-14
+CUST-00709,Archer PLC,Manufacturing,Belgium,Mid-Market,25992000,375000,833.0,60,2024-11-24
+CUST-00710,Anderson Duncan and Cooper,Wholesale & Distribution,Italy,Micro,756000,15000,716.0,45,2022-11-08
+CUST-00711,DAS,Public Sector & Education,Germany,Mid-Market,17651000,350000,717.0,60,2025-01-02
+CUST-00712,  Hutchinson Howe and Stewart ,Information Technology,Netherlands,Small,1546000,20000,743.0,60,2024-07-02
+CUST-00713,Geisler,Healthcare & Pharma,United Kingdom,Enterprise,55664000,1300000,721.0,45,2023-12-24
+CUST-00714,Geisler Etzold GbR,Financial Services,Netherlands,Mid-Market,11590000,300000,736.0,30,2024-06-26
+CUST-00715,Koninklijke Jochems,Healthcare & Pharma,France,Small,2117000,55000,727.0,45,2022-12-23
+CUST-00716,Equens,Retail & E-commerce,Netherlands,Mid-Market,5646000,60000,641.0,45,2022-10-31
+CUST-00717,Smith-Smith,Professional Services,Belgium,Small,2381000,45000,662.0,30,2022-08-21
+CUST-00718,Scheibe Schmiedt AG & Co. OHG,Retail & E-commerce,Germany,Small,2554000,45000,723.0,30,2023-03-31
+CUST-00719,Huurdeman NV,Professional Services,Poland,Small,1270000,20000,635.0,30,2023-06-03
+CUST-00720,Ross-Bibi,Public Sector & Education,Spain,Mid-Market,13640000,250000,781.0,60,2022-10-21
+CUST-00721,Brocacef,Wholesale & Distribution,Netherlands,Micro,587000,10000,666.0,45,2025-01-09
+CUST-00722,Steenbeek & Vaessen,Manufacturing,Spain,Micro,826000,5000,581.0,60,2022-03-12
+CUST-00723,Stichting de Vries,Construction,Italy,Mid-Market,4125000,55000,684.0,90,2024-02-12
+CUST-00724,Royal van Tours,Public Sector & Education,United Kingdom,Small,1946000,25000,828.0,60,2022-06-30
+CUST-00725,Junk GmbH,Retail & E-commerce,Sweden,Small,1753000,15000,622.0,30,2025-05-16
+CUST-00726,GlaxoSmithKline,Construction,Italy,Micro,498000,5000,659.0,60,2023-05-21
+CUST-00727,Ryan Turner and Gardner,Hospitality & Leisure,Netherlands,Small,977000,10000,695.0,45,2022-09-07
+CUST-00728,Vogt GmbH & Co. KG,Construction,Germany,Mid-Market,2452000,40000,627.0,60,2024-04-10
+CUST-00729,Mangold e.V.,Manufacturing,Germany,Micro,367000,0,717.0,90,2025-07-26
+CUST-00730,ter Waarbeek Groep,Wholesale & Distribution,Belgium,Small,2101000,20000,827.0,45,2025-12-29
+CUST-00731,Stinis & Perrono,Transportation & Logistics,Sweden,Enterprise,55383000,1200000,692.0,45,2025-04-11
+CUST-00732,van Breukeleveen & de Graaf,Construction,France,Micro,802000,20000,717.0,30,2023-06-21
+CUST-00733,Scott-Jones,Retail & E-commerce,Germany,Mid-Market,11550000,250000,685.0,14,2022-05-08
+CUST-00734,Brand Loyalty Group,Manufacturing,Sweden,Micro,620000,10000,661.0,60,2025-03-11
+CUST-00735,Harrison-Cartwright,Construction,United Kingdom,Mid-Market,7444000,250000,827.0,60,2026-02-16
+CUST-00736,Moss LLC,INFORMATION TECHNOLOGY,Germany,Mid-Market,16066000,350000,794.0,30,2024-04-12
+CUST-00737,  Osborne Moore and Berry ,Retail & E-commerce,Poland,Mid-Market,6814000,225000,801.0,30,2024-12-19
+CUST-00738,Weller Kabus e.V.,Transportation & Logistics,Germany,Micro,374000,10000,709.0,60,2025-07-12
+CUST-00739,Arts BV,Manufacturing,France,Small,1567000,20000,716.0,90,2025-05-05
+CUST-00740,van de Velden & van den Corput,Manufacturing,Belgium,Mid-Market,22717000,400000,624.0,60,2022-07-18
+CUST-00741,Stroh,Construction,Sweden,Micro,449000,10000,623.0,60,2025-06-10
+CUST-00742,Matthäi GmbH,Retail & E-commerce,Germany,Micro,322000,5000,617.0,30,2022-05-14
+CUST-00743,Vitol,Energy & Utilities,Germany,Micro,672000,15000,695.0,90,2024-06-02
+CUST-00744,Stumpf,Construction,United Kingdom,Enterprise,66838000,900000,693.0,30,2023-06-17
+CUST-00745,Kaul AG,Wholesale & Distribution,Poland,Mid-Market,9526000,125000,700.0,90,2024-12-15
+CUST-00746,Spier NV,Wholesale & Distribution,Netherlands,Small,1739000,25000,644.0,60,2023-01-30
+CUST-00747,Holden Ltd,TRANSPORTATION & LOGISTICS,Netherlands,Mid-Market,5958000,150000,755.0,30,2025-02-22
+CUST-00748,Webster-Murphy,Manufacturing,Sweden,Small,2774000,65000,690.0,60,2023-11-15
+CUST-00749,Jones Jones and Williams,Healthcare & Pharma,Spain,Small,1943000,30000,594.0,45,2025-03-29
+CUST-00750,Juncken Börner GmbH,Energy & Utilities,Germany,Small,2394000,50000,691.0,60,2024-04-15
+CUST-00751,Clark Baker and Miah,Hospitality & Leisure,Germany,Small,736000,15000,677.0,45,2024-02-03
+CUST-00752,Weihmann GbR,Transportation & Logistics,Belgium,Micro,412000,5000,690.0,45,2022-09-02
+CUST-00753,Rohleder AG & Co. KGaA,Hospitality & Leisure,United Kingdom,Mid-Market,5733000,200000,850.0,45,2024-01-19
+CUST-00754,Bacardi Nederland,Wholesale & Distribution,France,Mid-Market,9226000,75000,751.0,45,2022-10-28
+CUST-00755,Yates-Birch,Information Technology,Spain,Small,2137000,40000,750.0,45,2023-05-21
+CUST-00756,Kroker Baum Stiftung & Co. KGaA,Hospitality & Leisure,Netherlands,Small,1694000,10000,672.0,30,2024-10-27
+CUST-00757,Mende KG,Transportation & Logistics,Italy,Micro,546000,10000,647.0,30,2023-08-10
+CUST-00758,ASML,Financial Services,Netherlands,Enterprise,116752000,1800000,745.0,60,2023-09-03
+CUST-00759,Haering GbR,Construction,Poland,Mid-Market,6778000,65000,783.0,60,2022-12-23
+CUST-00760,Rust AG,Wholesale & Distribution,Netherlands,Mid-Market,8262000,150000,670.0,45,2024-06-29
+CUST-00761,Kobelt GmbH,Information Technology,Netherlands,Small,1300000,25000,689.0,30,2024-07-06
+CUST-00762,Clark-Davies,Retail & E-commerce,Netherlands,Micro,339000,5000,,60,2022-11-28
+CUST-00763,Royal de Kok,Construction,Netherlands,Micro,379000,10000,700.0,14,2022-08-04
+CUST-00764,Schaaf Drewes GmbH,Retail & E-commerce,Germany,Micro,311000,5000,539.0,30,2025-03-01
+CUST-00765,TBI,Financial Services,United Kingdom,Micro,670000,10000,825.0,30,2023-09-12
+CUST-00766,Cole Jordan and Flynn,Construction,Poland,Micro,244000,5000,652.0,60,2022-05-07
+CUST-00767,Macdonald Hardy and Rogers,Retail & E-commerce,France,Enterprise,23830000,0,573.0,30,2022-07-30
+CUST-00768,Faulkner-Lewis,Construction,France,Micro,544000,10000,666.0,90,2023-07-05
+CUST-00769,de Hoog & van Breukeleveen,Retail & E-commerce,Germany,Micro,357000,5000,612.0,30,2024-03-13
+CUST-00770,Woods-Faulkner,Professional Services,Italy,Mid-Market,4878000,125000,754.0,60,2023-10-19
+CUST-00771,  Röhricht AG & Co. KGaA ,Hospitality & Leisure,Netherlands,Small,811000,15000,702.0,30,2026-03-11
+CUST-00772,Stichting Levesque,Professional Services,Germany,Mid-Market,8600000,250000,795.0,90,2024-11-27
+CUST-00773,De Bijenkorf,Professional Services,Netherlands,Small,2488000,65000,705.0,30,2022-09-19
+CUST-00774,Watson-Jones,Energy & Utilities,Netherlands,Mid-Market,11859000,100000,579.0,60,2024-11-02
+CUST-00775,Robson-Lowe,Construction,France,Small,1399000,15000,740.0,14,2024-04-02
+CUST-00776,Kuijpers,Energy & Utilities,Netherlands,Small,4407000,50000,786.0,60,2024-08-10
+CUST-00777,Brenntag Nederland,Professional Services,Netherlands,Mid-Market,3148000,75000,,60,2025-05-29
+CUST-00778,Croon Elektrotechniek,Retail & E-commerce,Italy,Small,3940000,40000,561.0,30,2024-11-19
+CUST-00779,Holland Carter and Harris,Healthcare & Pharma,Netherlands,Small,5961000,70000,783.0,45,2023-10-02
+CUST-00780,van der Maath & Sitters,Energy & Utilities,France,Small,972000,25000,697.0,30,2023-07-30
+CUST-00781,Armstrong-Clements,Hospitality & Leisure,Germany,Micro,296000,5000,663.0,60,2024-09-24
+CUST-00782,Heijmans NV,Financial Services,Poland,Mid-Market,9323000,125000,772.0,30,2024-12-09
+CUST-00783,Riehl Wernecke AG,Manufacturing,United Kingdom,Micro,530000,5000,741.0,45,2025-04-28
+CUST-00784,Ritter Harloff GmbH & Co. KG,Professional Services,Netherlands,Micro,293000,5000,553.0,30,2025-02-24
+CUST-00785,Burke Myers and Jordan,Public Sector & Education,Poland,Micro,733000,5000,613.0,60,2024-10-05
+CUST-00786,Smith-Taylor,Manufacturing,Germany,Mid-Market,11404000,325000,792.0,60,2023-05-05
+CUST-00787,Taylor-Hardy,Healthcare & Pharma,Germany,Small,1558000,35000,761.0,45,2023-11-16
+CUST-00788,Barker PLC,Transportation & Logistics,United Kingdom,Mid-Market,7401000,65000,756.0,45,2024-07-06
+CUST-00789,Tröst Schmidt KGaA,Healthcare & Pharma,United Kingdom,Mid-Market,14003000,300000,850.0,45,2023-12-20
+CUST-00790,Jansdr & Meeusen,Professional Services,Germany,Micro,208000,5000,676.0,30,2023-02-25
+CUST-00791,Pearce PLC,Retail & E-commerce,Germany,Mid-Market,4236000,45000,607.0,30,2023-10-03
+CUST-00792,Veenstra & Smits,Manufacturing,Netherlands,Small,5375000,65000,644.0,60,2022-12-25
+CUST-00793,Bell-Chambers,Transportation & Logistics,France,Micro,298000,5000,664.0,45,2025-01-04
+CUST-00794,Tintzmann AG & Co. KG,Construction,Sweden,Mid-Market,7100000,125000,690.0,60,2022-04-02
+CUST-00795,Ellis and Sons,Construction,Germany,Mid-Market,6315000,125000,623.0,60,2023-10-20
+CUST-00796,Niemeier Faust KG,MANUFACTURING,Ireland,Micro,764000,5000,654.0,60,2022-07-25
+CUST-00797,Schottin Liebelt GmbH,Construction,Netherlands,Small,3099000,60000,678.0,60,2025-01-23
+CUST-00798,Holsten,Retail & E-commerce,Italy,Micro,574000,5000,758.0,30,2022-08-10
+CUST-00799,Metz Neuschäfer GmbH,Information Technology,Sweden,Small,1075000,15000,733.0,30,2023-06-15
+CUST-00800,Wohlgemut Stiftung & Co. KGaA,Information Technology,United Kingdom,Small,1134000,25000,655.0,45,2023-02-20
+CUST-00801,Page Thomson and Harrison,Information Technology,Netherlands,Small,1682000,35000,727.0,45,2024-09-19
+CUST-00802,Simmons Morgan and West,Transportation & Logistics,Germany,Small,1450000,10000,631.0,45,2024-05-14
+CUST-00803,Koninklijke Schuurmans,Financial Services,Netherlands,Micro,296000,5000,644.0,60,2025-07-04
+CUST-00804,van Salm & Walter,Professional Services,France,Mid-Market,10278000,200000,685.0,30,2024-09-14
+CUST-00805,Bachmann Ebert AG & Co. KGaA,Retail & E-commerce,Ireland,Small,1162000,25000,654.0,60,2024-05-21
+CUST-00806,Shell,Retail & E-commerce,Germany,Mid-Market,17400000,375000,744.0,14,2023-12-17
+CUST-00807,Huijzing & Stettyn,Information Technology,Netherlands,Micro,1104000,10000,775.0,30,2023-08-26
+CUST-00808,Green-Evans,Retail & E-commerce,Germany,Small,1624000,30000,727.0,30,2023-12-21
+CUST-00809,King-Brooks,Wholesale & Distribution,France,Small,2566000,20000,633.0,45,2023-11-06
+CUST-00810,  Johnson-Wood ,Public Sector & Education,France,Micro,292000,5000,,60,2025-04-08
+CUST-00811,Lynch-Campbell,CONSTRUCTION,Netherlands,Micro,498000,10000,733.0,60,2026-01-26
+CUST-00812,Jones and Sons,Construction,Spain,Small,1249000,35000,814.0,30,2024-04-17
+CUST-00813,Pohl OHG mbH,Public Sector & Education,Netherlands,Mid-Market,6265000,40000,669.0,60,2026-01-20
+CUST-00814,Arens Groep,Professional Services,United Kingdom,Micro,311000,5000,632.0,30,2024-03-08
+CUST-00815,van Brenen Groep,Retail & E-commerce,Belgium,Mid-Market,7206000,150000,690.0,30,2022-08-16
+CUST-00816,Bruce-Cooper,Financial Services,Netherlands,Small,2284000,40000,655.0,30,2023-07-13
+CUST-00817,Dobes GmbH,Financial Services,United Kingdom,Mid-Market,19755000,225000,724.0,30,2023-10-20
+CUST-00818,Stichting de Haas,Wholesale & Distribution,United Kingdom,Small,1573000,20000,697.0,45,2023-09-15
+CUST-00819,Turner Wilkins and Hill,Professional Services,Belgium,Small,2873000,25000,716.0,30,2024-10-11
+CUST-00820,Brooks Williams and Wood,Transportation & Logistics,Italy,Small,950000,10000,636.0,60,2022-08-26
+CUST-00821,Flantz,Construction,Belgium,Mid-Market,15626000,100000,525.0,45,2022-04-24
+CUST-00822,Primark,PROFESSIONAL SERVICES,Germany,Small,956000,10000,685.0,45,2024-10-28
+CUST-00823,Wheeler and Sons,Transportation & Logistics,Sweden,Small,1614000,15000,706.0,45,2023-06-14
+CUST-00824,Elliott Parsons and Mahmood,Professional Services,Sweden,Small,1180000,15000,746.0,30,2024-05-15
+CUST-00825,White Inc,Energy & Utilities,Netherlands,Mid-Market,12180000,325000,743.0,60,2023-09-24
+CUST-00826,Foster Atkinson and Kirby,Construction,Sweden,Micro,539000,5000,561.0,60,2025-07-30
+CUST-00827,Sorgatz GmbH,Professional Services,Spain,Small,2615000,35000,721.0,30,2026-04-13
+CUST-00828,Jenkins Barrett and Gilbert,Hospitality & Leisure,Netherlands,Small,2022000,40000,635.0,30,2023-02-23
+CUST-00829,Ziegert e.V.,Financial Services,France,Mid-Market,10739000,0,708.0,14,2024-09-19
+CUST-00830,Cooper-Smith,Hospitality & Leisure,Netherlands,Small,1352000,20000,711.0,30,2024-05-25
+CUST-00831,Boucsein,Professional Services,France,Small,1050000,20000,684.0,30,2025-10-11
+CUST-00832,Klingelhöfer GmbH,Wholesale & Distribution,Sweden,Enterprise,41325000,625000,700.0,45,2022-05-01
+CUST-00833,Taylor-Pearce,Manufacturing,Germany,Small,1531000,15000,668.0,60,2023-07-12
+CUST-00834,van Nederlotharingen & Duivenvoorden,Information Technology,Belgium,Micro,400000,5000,786.0,90,2022-08-04
+CUST-00835,Townsend Smith and Thomas,Information Technology,Netherlands,Micro,545000,10000,772.0,14,2024-08-08
+CUST-00836,O'Sullivan-Johnson,Professional Services,France,Micro,150000,5000,611.0,14,2024-09-16
+CUST-00837,Löchel Tintzmann GmbH,Information Technology,Italy,Micro,477000,5000,667.0,60,2025-09-14
+CUST-00838,Wilkinson Richards and White,Public Sector & Education,Netherlands,Small,3784000,60000,732.0,60,2022-09-17
+CUST-00839,van de Ven BV,Manufacturing,France,Mid-Market,19875000,250000,747.0,90,2025-03-04
+CUST-00840,Rose Grant and Miller,Wholesale & Distribution,Germany,Mid-Market,8195000,125000,,45,2024-05-24
+CUST-00841,Harrison-Elliott,Construction,Spain,Micro,201000,5000,558.0,60,2024-05-12
+CUST-00842,Blackburn-Hartley,Healthcare & Pharma,United Kingdom,Small,2695000,60000,682.0,45,2024-06-19
+CUST-00843,Sontag,Wholesale & Distribution,United Kingdom,Micro,187000,5000,757.0,45,2024-12-27
+CUST-00844,Dussen van AG,Manufacturing,Germany,Enterprise,147699000,2000000,688.0,45,2024-01-26
+CUST-00845,Tintzmann AG,Retail & E-commerce,France,Micro,402000,10000,762.0,60,2022-12-02
+CUST-00846,Watson-Norris,Financial Services,United Kingdom,Small,5412000,40000,765.0,30,2023-02-05
+CUST-00847,Geisel Köhler AG & Co. KG,Manufacturing,United Kingdom,Small,1214000,10000,611.0,60,2023-03-08
+CUST-00848,Wagner Drubin e.G.,Information Technology,France,Small,2849000,35000,661.0,30,2026-07-07
+CUST-00849,Gough-Dixon,Retail & E-commerce,Poland,Small,1723000,30000,740.0,30,2023-05-22
+CUST-00850,Edwards-Allen,Public Sector & Education,Germany,Mid-Market,8805000,0,755.0,60,2026-02-23
+CUST-00851,Murphy-Evans,Retail & E-commerce,Netherlands,Micro,239000,5000,635.0,30,2025-04-30
+CUST-00852,Zijlemans & Kleijse,Retail & E-commerce,Ireland,Mid-Market,11618000,125000,646.0,30,2024-03-13
+CUST-00853,Hekker BV,Energy & Utilities,Netherlands,Small,3762000,60000,795.0,60,2023-12-21
+CUST-00854,Adler,Financial Services,Poland,Mid-Market,28771000,600000,756.0,30,2023-01-20
+CUST-00855,Unit4,Retail & E-commerce,France,Mid-Market,13987000,200000,760.0,45,2023-10-16
+CUST-00856,Begum Inc,Wholesale & Distribution,Sweden,Enterprise,51427000,525000,761.0,45,2024-04-10
+CUST-00857,Weihmann,Information Technology,France,Micro,310000,10000,748.0,30,2022-10-16
+CUST-00858,Hauffer Jungfer GbR,Financial Services,Italy,Micro,347000,10000,719.0,30,2023-06-15
+CUST-00859,Koninklijke Elsenaar,Manufacturing,Spain,Micro,1159000,35000,741.0,45,2024-03-30
+CUST-00860,Dussen van Paffrath OHG mbH,Wholesale & Distribution,France,Micro,374000,5000,617.0,45,2025-03-24
+CUST-00861,Wilson PLC,Information Technology,Germany,Small,3568000,25000,767.0,30,2022-04-13
+CUST-00862,Rees-Hall,Information Technology,Netherlands,Enterprise,87234000,1500000,747.0,30,2025-12-17
+CUST-00863,Koninklijke François,Healthcare & Pharma,Germany,Enterprise,89039000,2200000,697.0,45,2022-06-17
+CUST-00864,  Anders Koch AG & Co. OHG ,Professional Services,Sweden,Small,1269000,10000,699.0,30,2024-07-17
+CUST-00865,Royal Persijn,Retail & E-commerce,Germany,Small,2337000,15000,660.0,30,2024-03-15
+CUST-00866,Royal van Venrooy,Financial Services,Spain,Mid-Market,12795000,125000,780.0,30,2024-07-17
+CUST-00867,Hutchinson Carter and Smith,Energy & Utilities,Belgium,Enterprise,77589000,1600000,684.0,60,2023-12-29
+CUST-00868,Jennings-Henderson,Healthcare & Pharma,Germany,Micro,756000,15000,649.0,45,2024-12-14
+CUST-00869,Anders,RETAIL & E-COMMERCE,Ireland,Small,1694000,40000,754.0,30,2024-03-23
+CUST-00870,de Bruyn Groep,Retail & E-commerce,Netherlands,Mid-Market,6204000,35000,625.0,30,2023-12-08
+CUST-00871,Döhn Haering GmbH & Co. OHG,Information Technology,France,Small,2509000,55000,728.0,30,2023-07-03
+CUST-00872,Hughes-Howard,Construction,Belgium,Small,1486000,15000,,60,2025-01-13
+CUST-00873,White Thomas and Barnes,Public Sector & Education,Netherlands,Enterprise,89403000,650000,634.0,60,2023-01-05
+CUST-00874,Thies Köhler GmbH & Co. KG,Manufacturing,Netherlands,Enterprise,62488000,1000000,843.0,60,2023-03-18
+CUST-00875,Salz AG,Information Technology,United Kingdom,Mid-Market,5673000,60000,591.0,30,2024-06-05
+CUST-00876,Schweitzer GmbH,Financial Services,Netherlands,Mid-Market,28130000,425000,770.0,30,2024-07-16
+CUST-00877,Swift Williams and Robson,Manufacturing,Italy,Micro,1198000,20000,,60,2023-06-07
+CUST-00878,Smith-Saunders,Transportation & Logistics,United Kingdom,Small,2299000,30000,642.0,45,2023-08-22
+CUST-00879,Koninklijke van Herstal,Professional Services,Netherlands,Small,1229000,20000,739.0,30,2024-08-13
+CUST-00880,Eerden & Martens,Professional Services,Germany,Small,1273000,20000,665.0,30,2026-04-12
+CUST-00881,Griffiths Whitehouse and Power,Manufacturing,Netherlands,Small,4210000,85000,726.0,60,2024-04-03
+CUST-00882,  Jumbo ,PROFESSIONAL SERVICES,Italy,Small,1246000,10000,730.0,30,2024-10-20
+CUST-00883,Winkler Hänel GmbH & Co. KG,Financial Services,France,Small,2020000,40000,714.0,30,2023-07-02
+CUST-00884,PostNL,Wholesale & Distribution,Netherlands,Mid-Market,24762000,225000,657.0,45,2022-11-07
+CUST-00885,Fraser Ltd,Retail & E-commerce,France,Small,1760000,20000,634.0,30,2022-07-04
+CUST-00886,Moenen NV,Manufacturing,Belgium,Small,4913000,100000,722.0,60,2025-08-20
+CUST-00887,Ellis LLC,Manufacturing,United Kingdom,Micro,318000,5000,625.0,60,2024-03-21
+CUST-00888,Stamrood NV,RETAIL & E-COMMERCE,Netherlands,Micro,559000,5000,682.0,30,2025-06-07
+CUST-00889,Watson Group,Retail & E-commerce,Netherlands,Mid-Market,22567000,175000,634.0,90,2024-05-31
+CUST-00890,Rogner,Information Technology,Germany,Small,1997000,35000,752.0,30,2022-05-04
+CUST-00891,Long and Sons,Transportation & Logistics,United Kingdom,Micro,354000,5000,777.0,90,2022-09-28
+CUST-00892,West LLC,Public Sector & Education,United Kingdom,Mid-Market,6042000,175000,768.0,60,2026-02-19
+CUST-00893,  Seidel ,Hospitality & Leisure,Germany,Small,1936000,30000,681.0,30,2022-09-13
+CUST-00894,Grant Bell and Tucker,Retail & E-commerce,Netherlands,Micro,313000,10000,715.0,30,2024-06-28
+CUST-00895,Poole Group,Information Technology,United Kingdom,Small,1900000,20000,628.0,14,2023-04-04
+CUST-00896,Franklin LLC,Financial Services,Netherlands,Micro,368000,10000,722.0,14,2023-08-02
+CUST-00897,Hewitt Inc,Transportation & Logistics,France,Small,3010000,15000,622.0,90,2025-05-07
+CUST-00898,Williams Wood and Hughes,,Belgium,Micro,744000,5000,604.0,30,2022-11-05
+CUST-00899,Mammoet,Retail & E-commerce,Netherlands,Micro,436000,5000,654.0,90,2023-05-07
+CUST-00900,Levesque & Schellekens,Wholesale & Distribution,France,Micro,316000,5000,728.0,45,2023-12-06
+CUST-00901,Interfood Group,Wholesale & Distribution,Netherlands,Small,3980000,70000,601.0,45,2024-04-19
+CUST-00902,Flynn PLC,,France,Micro,263000,5000,635.0,30,2024-10-02
+CUST-00903,Harris Ali and Walton,Construction,Netherlands,Mid-Market,4593000,100000,753.0,90,2023-07-16
+CUST-00904,  White and Sons ,Wholesale & Distribution,Germany,Micro,240000,5000,699.0,45,2025-07-09
+CUST-00905,van den Velden & Potters,Public Sector & Education,France,Small,1593000,35000,803.0,60,2024-08-22
+CUST-00906,Bähr,Professional Services,Netherlands,Small,802000,20000,788.0,30,2024-01-02
+CUST-00907,Koninklijke van der Smeede,Wholesale & Distribution,France,Small,1678000,30000,652.0,45,2024-11-09
+CUST-00908,Royal van de Biesenbos,Retail & E-commerce,Spain,Micro,618000,10000,704.0,30,2024-09-30
+CUST-00909,Constellium,Hospitality & Leisure,Sweden,Mid-Market,5253000,50000,460.0,60,2023-07-07
+CUST-00910,Newton and Sons,Transportation & Logistics,Netherlands,Mid-Market,9386000,125000,758.0,45,2024-04-27
+CUST-00911,Howard-Chambers,Healthcare & Pharma,Netherlands,Micro,399000,10000,771.0,45,2023-10-22
+CUST-00912,Wilms Sauer GbR,Financial Services,Germany,Micro,661000,5000,725.0,30,2023-02-08
+CUST-00913,Smith and Sons,Financial Services,Poland,Mid-Market,30583000,300000,606.0,30,2024-07-17
+CUST-00914,Mosley Groep,Public Sector & Education,Germany,Small,1795000,45000,708.0,60,2025-11-28
+CUST-00915,Stichting Köster,Public Sector & Education,Germany,Micro,605000,5000,654.0,60,2023-04-17
+CUST-00916,Stephens Hicks and Evans,Public Sector & Education,Spain,Micro,252000,5000,850.0,60,2025-05-03
+CUST-00917,  Tlustek Stiftung & Co. KG ,Construction,Netherlands,Small,2801000,35000,690.0,60,2023-08-20
+CUST-00918,Ligtvoet & van Velthoven,Retail & E-commerce,France,Mid-Market,7169000,125000,776.0,14,2023-08-27
+CUST-00919,Gertz Noack AG,Transportation & Logistics,Belgium,Small,2458000,85000,836.0,45,2022-08-08
+CUST-00920,Barnes and Sons,Wholesale & Distribution,United Kingdom,Enterprise,66624000,1600000,713.0,45,2023-05-28
+CUST-00921,Jones Fry and Flynn,Retail & E-commerce,Spain,Small,2291000,40000,771.0,90,2024-04-18
+CUST-00922,Edwards-Bell,Energy & Utilities,Germany,Small,3754000,100000,747.0,60,2024-08-15
+CUST-00923,Bijlsma BV,Professional Services,United Kingdom,Small,1198000,25000,774.0,14,2023-09-30
+CUST-00924,Taylor Hunt and Patel,Wholesale & Distribution,France,Small,3332000,80000,706.0,30,2022-06-03
+CUST-00925,Schaaf Ditschlerin GmbH,Retail & E-commerce,Netherlands,Micro,314000,5000,665.0,14,2022-08-31
+CUST-00926,Stichting Kleijse,Hospitality & Leisure,Poland,Micro,440000,5000,656.0,30,2022-02-14
+CUST-00927,Zorbach Schwital GmbH & Co. KGaA,Retail & E-commerce,Spain,Small,1535000,10000,649.0,60,2023-07-20
+CUST-00928,Gertz Trommler KG,Energy & Utilities,Sweden,Mid-Market,16640000,100000,696.0,60,2025-07-04
+CUST-00929,Zimmer,Professional Services,Spain,Micro,287000,5000,602.0,30,2024-08-05
+CUST-00930,Kwaadland & de Groot,Information Technology,Germany,Small,2013000,15000,688.0,45,2023-04-30
+CUST-00931,Stichting Lafleur,Transportation & Logistics,Belgium,Small,1050000,20000,700.0,45,2023-06-15
+CUST-00932,  Tintzmann KG ,Manufacturing,Germany,Small,2674000,45000,,45,2025-10-14
+CUST-00933,Lansink Groep,Manufacturing,Netherlands,Mid-Market,12237000,60000,609.0,60,2022-08-09
+CUST-00934,Groenestein & van Voorst,Healthcare & Pharma,Germany,Mid-Market,8711000,150000,777.0,45,2024-04-24
+CUST-00935,Morris-Smith,Healthcare & Pharma,Germany,Mid-Market,10836000,225000,716.0,45,2024-02-29
+CUST-00936,Freshour & Vertooren,Retail & E-commerce,Netherlands,Micro,470000,10000,738.0,14,2023-03-03
+CUST-00937,Rousselet BV,Public Sector & Education,Italy,Small,1612000,20000,754.0,60,2023-11-06
+CUST-00938,Townsend Smith and Griffiths,RETAIL & E-COMMERCE,Netherlands,Small,1704000,45000,694.0,45,2024-01-20
+CUST-00939,  Cooper Ltd ,Financial Services,Belgium,Micro,408000,10000,787.0,30,2025-07-31
+CUST-00940,van Asten & van Velzen,Retail & E-commerce,Spain,Micro,1271000,25000,718.0,60,2023-02-19
+CUST-00941,Royal de Bruin,Hospitality & Leisure,France,Micro,499000,10000,794.0,30,2024-05-20
+CUST-00942,Pearson-Whitehead,Energy & Utilities,Netherlands,Small,3202000,50000,624.0,14,2023-12-29
+CUST-00943,Fröhlich GmbH & Co. KG,Retail & E-commerce,France,Small,2867000,60000,683.0,30,2024-04-21
+CUST-00944,  Harris LLC ,Manufacturing,Spain,Micro,245000,5000,763.0,60,2025-01-29
+CUST-00945,Eelman NV,Manufacturing,Italy,Mid-Market,3795000,85000,657.0,45,2024-03-21
+CUST-00946,Walsh-Tucker,HOSPITALITY & LEISURE,Germany,Mid-Market,5197000,150000,762.0,30,2022-06-15
+CUST-00947,Wright-Osborne,Information Technology,Netherlands,Micro,262000,5000,775.0,30,2023-05-29
+CUST-00948,van Dommelen Groep,Energy & Utilities,France,Mid-Market,12782000,300000,735.0,60,2023-09-09
+CUST-00949,Ball Fraser and Spencer,Financial Services,Netherlands,Micro,704000,15000,818.0,45,2023-05-04
+CUST-00950,Bolton PLC,Transportation & Logistics,Spain,Mid-Market,12101000,275000,,90,2024-05-16
+CUST-00951,Koninklijke Palman,Wholesale & Distribution,United Kingdom,Enterprise,38121000,1000000,741.0,45,2022-07-08
+CUST-00952,Leach PLC,Hospitality & Leisure,Spain,Micro,371000,5000,,60,2023-03-11
+CUST-00953,Claesdr & Wolters,Hospitality & Leisure,Ireland,Mid-Market,6261000,40000,648.0,30,2025-12-31
+CUST-00954,Nicholson-West,Retail & E-commerce,France,Enterprise,71925000,1000000,737.0,30,2022-03-08
+CUST-00955,Butte Mühle AG,Public Sector & Education,Poland,Mid-Market,8088000,225000,749.0,30,2023-11-24
+CUST-00956,Amtrada Holding,Financial Services,United Kingdom,Enterprise,184339000,2500000,,30,2025-08-14
+CUST-00957,Stichting van der Sloot,Healthcare & Pharma,Netherlands,Small,2152000,35000,,45,2026-05-19
+CUST-00958,d' Heripon & de Gruson,Wholesale & Distribution,Italy,Micro,1180000,15000,688.0,45,2025-05-31
+CUST-00959,van Ginkel & Brouwer,Wholesale & Distribution,United Kingdom,Mid-Market,7472000,100000,756.0,45,2023-09-19
+CUST-00960,Sam & Dachgelt,,Ireland,Small,2898000,65000,673.0,45,2024-09-15
+CUST-00961,King Cunningham and Ward,Wholesale & Distribution,Germany,Small,2102000,20000,,45,2022-03-04
+CUST-00962,Wernecke Schacht GbR,Manufacturing,Germany,Small,2124000,25000,644.0,60,2022-11-01
+CUST-00963,Kraushaar GmbH & Co. OHG,Retail & E-commerce,Italy,Small,2310000,10000,615.0,14,2023-09-25
+CUST-00964,IHC Merwede,Retail & E-commerce,Netherlands,Micro,387000,5000,753.0,30,2024-05-01
+CUST-00965,Burns-Byrne,Public Sector & Education,United Kingdom,Mid-Market,3084000,25000,699.0,60,2025-10-31
+CUST-00966,Paffrath KG,,France,Micro,134000,5000,678.0,45,2023-08-29
+CUST-00967,Stey,Public Sector & Education,Netherlands,Mid-Market,18117000,375000,745.0,60,2023-10-02
+CUST-00968,Dussen van e.G.,Retail & E-commerce,Netherlands,Mid-Market,15458000,225000,790.0,30,2023-11-19
+CUST-00969,Kortman & Meyer,Wholesale & Distribution,Italy,Small,4580000,40000,780.0,45,2022-10-23
+CUST-00970,Thomas Inc,Retail & E-commerce,Netherlands,Small,1782000,25000,799.0,60,2025-02-25
+CUST-00971,Gutknecht Schottin AG & Co. KG,Hospitality & Leisure,Spain,Small,749000,5000,573.0,30,2025-02-19
+CUST-00972,Juncken Vogt e.V.,Construction,Spain,Enterprise,40093000,900000,645.0,60,2026-03-27
+CUST-00973,McCarthy Group,Retail & E-commerce,United Kingdom,Mid-Market,8932000,100000,653.0,30,2023-05-28
+CUST-00974,  Hofmann Pölitz GmbH & Co. KG ,Financial Services,Germany,Small,1739000,20000,812.0,60,2024-01-06
+CUST-00975,Johnson Bishop and Burton,Transportation & Logistics,Netherlands,Micro,836000,15000,699.0,45,2022-09-05
+CUST-00976,Jorlink & Godfrey van Alemannië,Professional Services,Italy,Micro,970000,25000,736.0,30,2022-08-06
+CUST-00977,Marsh Thornton and Taylor,Wholesale & Distribution,Netherlands,Small,2607000,55000,685.0,30,2024-02-23
+CUST-00978,CCV Holland,Manufacturing,Germany,Enterprise,79728000,1400000,622.0,60,2023-02-07
+CUST-00979,Bender Gerlach GbR,Wholesale & Distribution,Sweden,Mid-Market,5954000,100000,611.0,45,2024-11-30
+CUST-00980,de la Fleche & Bresé,Retail & E-commerce,Germany,Micro,887000,15000,683.0,30,2023-03-30
+CUST-00981,Royal Palman,Public Sector & Education,Germany,Mid-Market,10576000,375000,850.0,90,2026-01-08
+CUST-00982,Jones Phillips and Patel,Healthcare & Pharma,Ireland,Small,1998000,15000,786.0,45,2022-04-04
+CUST-00983,Koninklijke Schotte,Information Technology,Netherlands,Mid-Market,12138000,225000,644.0,30,2022-02-08
+CUST-00984,Oda BV,Wholesale & Distribution,Netherlands,Micro,408000,10000,705.0,45,2023-12-11
+CUST-00985,Vermaat Groep,Retail & E-commerce,Belgium,Small,1903000,45000,704.0,60,2023-11-16
+CUST-00986,Royal van Beek,Financial Services,Spain,Mid-Market,6732000,95000,670.0,90,2025-05-03
+CUST-00987,Cichorius,Manufacturing,Poland,Micro,974000,15000,615.0,14,2023-05-31
+CUST-00988,Kelly-West,Construction,Spain,Mid-Market,7207000,75000,722.0,60,2023-06-10
+CUST-00989,Werner Plath GmbH,Manufacturing,Ireland,Enterprise,151704000,2500000,739.0,60,2024-04-09
+CUST-00990,James Collins and Ellis,Healthcare & Pharma,Netherlands,Micro,505000,5000,719.0,45,2022-11-25
+CUST-00991,van den Oever & Boeser,Professional Services,France,Micro,333000,5000,668.0,14,2022-04-27
+CUST-00992,Gardiner and Sons,,Netherlands,Small,1215000,20000,628.0,30,2024-02-08
+CUST-00993,Rhodes Inc,Healthcare & Pharma,Sweden,Small,3039000,40000,725.0,45,2024-01-16
+CUST-00994,Scheer & Zijlmans,Retail & E-commerce,Sweden,Micro,298000,5000,618.0,14,2022-05-04
+CUST-00995,Sogeti,Financial Services,Germany,Small,2141000,25000,678.0,60,2025-11-14
+CUST-00996,Holland Patel and Wright,Manufacturing,Italy,Mid-Market,12002000,275000,751.0,14,2023-03-11
+CUST-00997,Fox-Stone,Professional Services,United Kingdom,Micro,374000,5000,682.0,90,2023-01-14
+CUST-00998,Morris-Holmes,Construction,Netherlands,Small,771000,15000,678.0,60,2023-02-22
+CUST-00999,de Jonge BV,Public Sector & Education,France,Mid-Market,9211000,100000,850.0,45,2023-12-17
+CUST-01000,Porter Stevens and Quinn,Transportation & Logistics,Ireland,Small,2219000,65000,,30,2023-06-24

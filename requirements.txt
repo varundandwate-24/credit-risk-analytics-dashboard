@@ -1,0 +1,33 @@
+# ---------------------------------------------------------------------------
+# Credit Risk Analytics Dashboard — Python dependencies
+# Verified against Python 3.10 / 3.11 / 3.12
+#   pip install -r requirements.txt
+# ---------------------------------------------------------------------------
+
+# --- Core data engineering -------------------------------------------------
+pandas>=2.0,<3.0
+numpy>=1.24,<3.0
+
+# --- Synthetic data generation --------------------------------------------
+Faker>=20.0            # optional: the generator falls back to an internal name synthesiser
+
+# --- Machine learning ------------------------------------------------------
+scikit-learn>=1.3,<2.0
+joblib>=1.3
+
+# --- Visualisation ---------------------------------------------------------
+matplotlib>=3.7
+seaborn>=0.13
+
+# --- Notebook environment --------------------------------------------------
+jupyterlab>=4.0
+notebook>=7.0
+ipykernel>=6.25
+nbconvert>=7.8         # headless execution: jupyter nbconvert --execute
+
+# --- Testing ---------------------------------------------------------------
+pytest>=7.4
+duckdb>=0.10           # runs sql/schema_and_analytics.sql without a Postgres server
+
+# --- Optional: keep the notebook and the .py script in sync ----------------
+jupytext>=1.16
